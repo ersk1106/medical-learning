@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第23回 脳深部刺激療法（DBS）｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a><a href="../lessons/23-dbs.html" class="cur">第23回 DBS</a></div></details></div></header>
+<main><div class="meta">配信日：2026-12-07　分野：脳神経外科</div><article><h1>第23回 脳深部刺激療法（DBS）</h1>
+<p>読み方：のうしんぶしげきりょうほう（ディービーエス）</p>
+<blockquote>
+<p>配信日：2026-12-07 ／ <a href="https://claude.ai/code/session_01Tv91JFUp3tVHUSUY5fnxNw" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>脳の奥深くに細い電極（リード）を入れ、胸に埋めた電池つきの装置から弱い電気を流し続けて、パーキンソン病のふるえや動きにくさ、薬の効き目の波をやわらげる治療です。病気そのものを治すのではなく「症状を調整する」治療で、刺激の強さは手術後も体の外から何度でも変えられます。</p>
+<h2>どんな時に必要になるか</h2>
+<h3>病気の成り立ち</h3>
+<ul>
+<li>パーキンソン病では、脳の奥の「大脳基底核」という運動の調整回路のバランスが崩れ、ふるえ（振戦）・こわばり（固縮）・動作がゆっくりになる（無動）などが出ます</li>
+<li>初めは薬（L-ドパなど）がよく効きますが、年数がたつと次の問題が出やすくなります</li>
+<li><strong>ウェアリング・オフ</strong>：薬が切れる時間帯に急に動けなくなる（日内変動）</li>
+<li><strong>ジスキネジア</strong>：薬が効きすぎる時間に体が勝手にくねくね動く</li>
+<li>DBSは、この乱れた回路の一点を電気で刺激して、症状の波を小さくします</li>
+<li>パーキンソン病のほか、<strong>本態性振戦</strong>（ふるえだけが出る病気）、<strong>ジストニア</strong>（筋肉が勝手にこわばりねじれる病気）にも使われます。点数表の通知では、薬などが効かない慢性難治性疼痛、振戦などの神経症状、てんかんの治療も対象として書かれています</li>
+</ul>
+<h3>どこを刺激するか（標的）</h3>
+<table>
+<thead>
+<tr>
+<th>標的</th>
+<th>読み方</th>
+<th>主な対象</th>
+<th>特徴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>STN</td>
+<td>視床下核（ししょうかかく）</td>
+<td>パーキンソン病</td>
+<td>薬を減らしやすい。認知・精神面の変化はGPiよりやや多い傾向</td>
+</tr>
+<tr>
+<td>GPi</td>
+<td>淡蒼球内節（たんそうきゅうないせつ）</td>
+<td>パーキンソン病、ジストニア</td>
+<td>ジスキネジアや薬の波に効く。薬は減りにくい</td>
+</tr>
+<tr>
+<td>Vim</td>
+<td>視床腹中間核（ししょうふくちゅうかんかく）</td>
+<td>ふるえ（本態性振戦など）</td>
+<td>ふるえに効くが、歩行やバランスには効かない</td>
+</tr>
+</tbody>
+</table>
+<p>（日本神経学会 パーキンソン病治療ガイドライン2011の手術療法の章、米国NINDSの解説より）</p>
+<p><a href="../figures/23/fig2_targets.png" target="_blank"><img alt="図2 DBSの主な標的（ターゲット）と得意な症状" src="../figures/23/fig2_targets.png" /></a></p>
+<h3>手術を考える目安（パーキンソン病）</h3>
+<ul>
+<li>厳密な共通基準はありませんが、メーカーの医療者向け資料では次のときに検討するとされています</li>
+<li>ウェアリング・オフが出て、薬の調整で抑えにくい</li>
+<li>ジスキネジアなどの副作用で、薬を増やせない</li>
+<li>本人が薬のコントロールに満足できない</li>
+<li>向いていない例：認知症、病気そのものからくるうつ・幻覚（薬が原因のものは別）、高齢、薬が効いている時と切れている時の差が小さい</li>
+<li><strong>L-ドパがよく効く人ほど手術の効果も大きい</strong>。L-ドパを飲んで動きがどれだけ良くなるかを調べる「L-ドパテスト」で見込みを判断します（愛知医科大学の解説）</li>
+<li>年齢は多くの施設で<strong>70歳程度</strong>を検討の目安にしている（同上）</li>
+<li>術前に、神経心理検査（記憶・注意など）や精神面の評価を行います。北海道大学の説明資料では、術前・術後の精神科評価は必須とされています</li>
+<li>「薬が効く症状はDBSでもよくなる。薬が効かない症状はDBSでもよくなりにくい」が基本の考え方です</li>
+</ul>
+<h3>期待できる効果（出典で確認できた数字）</h3>
+<ul>
+<li>ドイツ・オーストリアのランダム化試験（NEJM 2006、156人）：STN-DBS群は生活の質の指標（PDQ-39）が42→32（24％改善）、薬が切れた時の運動症状（UPDRS-III）が48→28。薬だけの群は40→40で変化なし</li>
+<li>愛知医科大学の96例（6か月後）：ジスキネジアのないオン時間が約2.7倍、オフ時間が約39％に短縮、薬の量（L-ドパ換算）が約63％に減量</li>
+<li>同・49例の5年間：オフ時の運動症状スコアは術前55.7→5年後25.8。一方、オン時は14.3→21.1と悪化しており、病気の進行は止まらないことを示す</li>
+<li>年齢で効果が変わる：60歳未満はオフ時60％改善、70歳以上は20％改善にとどまり、オン時は20％超悪化（同解説）</li>
+</ul>
+<h3>緊急度とタイミング</h3>
+<ul>
+<li><strong>完全に予定手術</strong>です。緊急で行うことはありません</li>
+<li>脳神経内科で長年治療し、薬だけでは生活が難しくなってきた段階で検討されます</li>
+<li>運動合併症が出てからDBSまで、多くの研究で<strong>約10年</strong>かかっています（愛知医科大学の解説）。日本の専門医のインタビューでも、多くの人は発症から約10年後に考え始めると紹介されています</li>
+</ul>
+<h3>手術しない場合の経過</h3>
+<ul>
+<li>病気の進行そのものは、手術をしてもしなくても止まりません（DBSは進行を遅らせる治療ではない）</li>
+<li>手術をしない場合は、薬の種類・回数の工夫を続けます。薬の波が大きくなり、生活の質が下がっていくことがあります</li>
+</ul>
+<h3>手術以外・別の選択肢</h3>
+<ul>
+<li>薬の調整（飲む回数を増やす、作用の長い薬、貼り薬など）</li>
+<li>持続的に薬を入れる治療（胃ろうから薬を流すポンプ、皮下注射のポンプなど）</li>
+<li>ふるえに対しては、頭を切らずに超音波で狙った場所を焼く<strong>集束超音波治療</strong>や、ガンマナイフ（第14回）なども選択肢になります</li>
+<li>リハビリ（運動療法・言語療法）は、どの治療とも並行して続けます</li>
+</ul>
+<h3>患者が手術に至るまでの典型的な流れ</h3>
+<ol>
+<li>脳神経内科でパーキンソン病の治療を数年〜十数年続ける</li>
+<li>薬の波（オフ・ジスキネジア）が強くなり、主治医からDBSを提案される（または患者が相談）</li>
+<li>DBSを行う施設で、L-ドパテスト、MRI、神経心理検査、精神科評価を受ける</li>
+<li>脳神経内科医と脳神経外科医が一緒に適応を判断し、本人・家族と話し合う</li>
+<li>入院、手術</li>
+</ol>
+<h2>関係する解剖</h2>
+<ul>
+<li><strong>大脳基底核</strong>：大脳の深部にある神経細胞の集まり。線条体（被殻・尾状核）、淡蒼球、視床下核、黒質などからなり、運動の「アクセルとブレーキ」を調整します</li>
+<li><strong>黒質</strong>：ドーパミンをつくる細胞がある場所。パーキンソン病ではここの細胞が減ります</li>
+<li><strong>視床下核（STN）</strong>：数ミリの小さな核。最もよく使われる標的の一つ</li>
+<li><strong>淡蒼球内節（GPi）</strong>：基底核の出口にあたる部分</li>
+<li><strong>視床</strong>：感覚や運動の情報の中継所。そのうちVimがふるえの標的</li>
+<li><strong>内包</strong>：標的のすぐ近くを通る運動の神経の太い束。電気が広がると、しびれ・筋肉のつっぱり・話しにくさなどの副作用につながります</li>
+<li><strong>頭蓋骨の穴（バーホール）</strong>：前頭部に直径約14mm（北海道大学資料、ボストン・サイエンティフィックの患者向け資料）</li>
+</ul>
+<p><a href="../figures/23/fig1_system.png" target="_blank"><img alt="図1 DBSの全体像：リード・延長ケーブル・刺激装置" src="../figures/23/fig1_system.png" /></a></p>
+<h2>麻酔の種類と体位</h2>
+<ul>
+<li>代表的な方法は<strong>2段階</strong>です</li>
+<li><strong>リードを入れる段階</strong>：頭皮に局所麻酔をし、患者は<strong>起きた状態</strong>。手を動かしたり質問に答えたりして、効果と副作用を確かめます</li>
+<li><strong>刺激装置を胸に入れる段階</strong>：<strong>全身麻酔</strong></li>
+<li>全身麻酔のまま画像で位置を確かめてリードを入れる施設もあり、麻酔の方法は施設によって異なります</li>
+<li>体位は<strong>仰向け</strong>（頭を少し起こす）で、頭は定位脳手術用の<strong>フレーム</strong>で手術台に固定します</li>
+</ul>
+<h2>手術の流れ</h2>
+<ol>
+<li><strong>フレーム装着</strong>：局所麻酔で、頭に金属のフレームを取り付けて固定する</li>
+<li><strong>画像撮影と計画</strong>：フレームをつけたままMRIやCTを撮り、標的（ターゲット）の座標とリードの通り道を決める</li>
+<li><strong>穿頭</strong>：前頭部の頭皮を約4〜5cm切開し、頭蓋骨に直径約14mmの穴を開ける</li>
+<li><strong>微小電極記録</strong>：細い記録用電極を進め、神経細胞の電気活動を「音」や波形で聞きながら、標的の位置を確かめる</li>
+<li><strong>試験刺激</strong>：実際に電気を流し、ふるえやこわばりが良くなるか、しびれ・話しにくさなどの副作用が出ないかを、患者に動いてもらいながら確認する。効果がない・副作用を抑えられないときは、入れ直すか中止することがある</li>
+<li><strong>リード留置</strong>：X線透視などで位置を確かめ、リードを頭蓋骨に固定する（両側なら反対側も同じ手順）</li>
+<li><strong>刺激装置の植込み</strong>：全身麻酔に切り替え、鎖骨の下の皮膚の下に刺激装置を埋め、延長ケーブルを皮膚の下に通してリードとつなぐ。装置の植込みは<strong>数日後に別に行う</strong>こともある</li>
+<li><strong>術後の画像</strong>：X線やCTで位置を確認して病室へ</li>
+</ol>
+<p><a href="../figures/23/fig3_steps.png" target="_blank"><img alt="図3 DBS手術の流れ（覚醒下で行う代表的な例）" src="../figures/23/fig3_steps.png" /></a></p>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>手術時間：全体で<strong>約4〜8時間</strong>（ボストン・サイエンティフィックの患者向け資料）。北海道大学の資料では合計<strong>7〜8時間程度</strong>、朝8時に手術室に入り夕方に病室に戻る</li>
+<li>入院期間：通常<strong>1〜2週間</strong>（ボストン・サイエンティフィック）。北海道大学では術後<strong>2週間程度</strong>で傷が落ち着いてから脳神経内科へ転科し、薬と刺激の調整を続ける</li>
+<li>施設によって、リードと装置の手術を分ける、約1週間のテスト刺激期間を設けるなど流れが違います</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>当日</strong>：意識・手足の動き・話し方・頭痛・けいれんの有無を頻回にチェック。術後の画像で出血がないか、リードの位置を確認</li>
+<li><strong>管</strong>：点滴は食事がとれるまで。尿道カテーテルを入れた場合は歩けるようになったら抜く（時期は施設による）。脳のドレーンは通常入れません</li>
+<li><strong>安静度・歩行</strong>：翌日以降、状態を見て座る・歩くを再開（主治医の指示）。もともと転びやすい病気なので、歩行は付き添いから</li>
+<li><strong>食事</strong>：麻酔から覚めて吐き気がなければ再開。パーキンソン病の薬は、飲み方について医師から特別な指示が出ることがある</li>
+<li><strong>刺激の調整</strong>：入院中に医師が刺激を入れ始め、強さや電極の場所を調整します。同時に薬の量も見直します</li>
+<li><strong>「マイクロレジョン効果」</strong>：電極を入れただけで一時的に症状が良くなることがあり、数日〜数週で薄れます。刺激調整はこれが落ち着くのを見ながら行います（一般的な説明。程度や期間は個人差あり）</li>
+<li><strong>リハビリ</strong>：歩行・バランス・言語のリハビリを続ける</li>
+<li><strong>退院の目安</strong>：傷に問題がない、刺激と薬の調整がある程度まとまった、安全に生活できる</li>
+<li><strong>退院後</strong>：刺激調整と検査のために定期通院が続きます。装置は生涯にわたって点検が必要</li>
+</ul>
+<h2>合併症と副作用</h2>
+<h3>頻度の全体像（出典で確認できた数字）</h3>
+<ul>
+<li><strong>日本のDBS Study Group（457例、1年以上の追跡）</strong>：頭蓋内出血 1.8％、感染 2.8％、機器のトラブル 0.4％、てんかん 0.0％、その他 1.3％。頭蓋内出血で後遺症が残った重い例は1例（メドトロニックの医療者向け資料）</li>
+<li><strong>103報告の系統的レビュー（PLOS ONE 2018）</strong>：頭蓋内の有害事象 3.4〜3.8％、機器の抜去（主に感染）3.8〜4.3％、リードの入れ直し 4.5〜5.8％</li>
+<li>同じ論文の単施設123例：脳内出血 1.6％（いずれも小さく一時的な症状）、感染による装置の抜去 3.3％</li>
+<li><strong>ドイツ・オーストリアのランダム化試験（NEJM 2006、156人）</strong>：刺激群で重い有害事象10件、うち死亡3件（1件は自殺）。薬だけの群は3件（MDedgeの報道より）</li>
+</ul>
+<h3>術中</h3>
+<ul>
+<li>脳内出血（リードや記録用電極の通り道で）</li>
+<li>けいれん</li>
+<li>起きている時間が長いため、疲れ・不安・痛み、頭の位置による首の痛み</li>
+<li>標的が見つからない、試験刺激で副作用が強いなどで手術を中止することがある</li>
+</ul>
+<h3>術後早期</h3>
+<ul>
+<li>出血、脳のむくみ、頭痛</li>
+<li>一時的な混乱（せん妄）</li>
+<li>傷の感染、皮膚のトラブル</li>
+<li>刺激による副作用：しびれ・ピリピリ感、筋肉のつっぱり、話しにくさ（構音障害）、バランスの悪化、気分や行動の変化。<strong>刺激の設定を変えれば戻ることが多い</strong>のがDBSの特徴です（NINDS）</li>
+</ul>
+<h3>退院後</h3>
+<ul>
+<li><strong>感染</strong>：装置やケーブルの周りの感染は、機器を抜く必要が出ることがある</li>
+<li><strong>リードの断線・ずれ</strong>、装置の不具合 → 入れ直しの手術</li>
+<li><strong>電池切れ</strong>：非充電式は一般に<strong>3〜5年程度</strong>、充電式は<strong>約10年以上</strong>で交換（使い方で変わる）。交換は胸の装置だけを入れ替える手術</li>
+<li>長期的な認知機能の変化（言葉がすぐ出ない、段取りが苦手になるなど）。STNで注意が必要とされる</li>
+<li>抑うつ、意欲の低下、衝動的な行動など精神面の変化</li>
+<li>病気自体の進行（歩行・すくみ・転倒・飲み込みなどは、DBSで良くならない、または後から出てくる）</li>
+</ul>
+<h3>麻酔・薬の副作用</h3>
+<ul>
+<li>全身麻酔：吐き気・嘔吐、のどの痛み、まれにアレルギー</li>
+<li>薬を急に減らしたり止めたりすると、体が固まり高熱が出る危険な状態が起こることがあるため、薬の調整は必ず医師の指示で行う</li>
+</ul>
+<h3>医師の説明の仕方（例）</h3>
+<ul>
+<li>「病気を治す手術ではなく、薬の波を小さくして生活しやすくするための治療です」</li>
+<li>「薬が効いている時の一番よい状態に近づけるのが目標で、それ以上によくなることは期待しにくいです」</li>
+<li>「出血や感染が数％ほど起こります。刺激の副作用は設定を変えると戻ることが多いです」</li>
+<li>「電池の交換、刺激の調整のための通院が、この先ずっと続きます」</li>
+</ul>
+<h3>看護の観察ポイント</h3>
+<ul>
+<li>意識・話し方・手足の動き・瞳孔、頭痛・嘔吐・けいれん（出血のサイン）</li>
+<li>傷と胸の装置部の発赤・腫れ・滲出液・発熱（感染）</li>
+<li>刺激後の変化：しびれ、口のもつれ、目の動き、気分の変化（落ち込み・多弁・衝動性）</li>
+<li>服薬時間の厳守（入院すると薬の時間がずれやすい）</li>
+<li>転倒予防、夜間のせん妄</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q1. 頭に電極が入ったまま、ずっと電気が流れているの？</strong>
+パーキンソン病では24時間刺激し続けることが多く、本態性振戦では起きている間だけオンにして寝る時はオフ、のように使うことも多いとされています（ボストン・サイエンティフィックの患者向け資料）。</p>
+<p><strong>Q2. 電池が切れたらどうなるの？</strong>
+刺激が止まり、症状が手術前の状態に戻っていきます。そのため、非充電式なら数年ごとに胸の装置だけを入れ替える手術をします。充電式は体の外から充電器を当てて充電します。</p>
+<p><strong>Q3. MRIや空港の金属探知機は大丈夫？</strong>
+MRIは通常は使えませんが、条件付きで撮影できる装置もあります。盗難防止ゲート・金属探知機・IH炊飯器など強い電磁場では、刺激が止まったり不快な刺激を感じたりすることがあるため、患者手帳とカードを持ち歩いて提示します。家電やオフィス機器は普通の使い方ならほとんど影響しないとされています。</p>
+<p><strong>Q4. 手術中に起きているのは痛くないの？</strong>
+脳そのものには痛みを感じる仕組みがないため、頭皮と骨膜に局所麻酔をすれば、脳に電極を進める操作自体は痛みを感じにくいとされます。つらさの中心は、長時間同じ姿勢でいることや、薬を止めている時のこわばりです（施設の説明で確認を）。</p>
+<p><strong>Q5. 「DBSをすれば薬がいらなくなる」は本当？</strong>
+誤解です。多くの人は手術後も薬を飲み続けます（量は減ることが多い）。メイヨー・クリニックの医師の動画では、同院の患者の平均80％が薬を約半分に減らせたと紹介されていますが、個人差があります。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師（脳神経内科・脳神経外科）</strong>：目的は「治す」ではなく「症状の波を減らす」こと、標的の選び方、効く症状と効かない症状、手術の方法（起きている時間があること）、合併症（出血・感染・機器トラブル・刺激の副作用・認知や精神面の変化）、電池交換と通院が生涯続くこと、他の選択肢（薬の調整、ポンプ治療、集束超音波など）</li>
+<li><strong>看護師</strong>：入院から退院までの流れ、手術当日の絶飲食と服薬の指示、手術中に協力してもらうこと（声かけに答える、手を動かす）、術後の観察、傷と装置部の管理、退院後の受診の目安（発熱・傷の腫れ・急な症状の悪化）</li>
+<li><strong>技師</strong>：術前MRI（フレームをつけて撮ることがある）、植込み後のMRIは条件付きの装置か確認が必要なこと、病院内の機器（電気メス・心電図など）との干渉の注意</li>
+<li><strong>医事課</strong>：手術料（K181）、高額療養費、パーキンソン病は指定難病（重症度により医療費助成の対象）になりうること、身体障害者手帳の制度など。退院後の管理料や交換術の費用</li>
+</ul>
+<h2>診療報酬</h2>
+<p>令和8年度診療報酬改定の点数表で確認しました（告示：令和8年厚生労働省告示第69号、通知：保医発0305第6号、レセプト算定ナビ 2026年版）。</p>
+<table>
+<thead>
+<tr>
+<th>区分番号</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>K181「1」</strong></td>
+<td>脳刺激装置植込術（頭蓋内電極植込術を含む） 片側の場合</td>
+<td><strong>65,100点</strong></td>
+</tr>
+<tr>
+<td><strong>K181「2」</strong></td>
+<td>同 両側の場合</td>
+<td><strong>71,350点</strong></td>
+</tr>
+<tr>
+<td>K181-2</td>
+<td>脳刺激装置交換術（電池交換など）</td>
+<td>今回の検索では点数を確認できず（最新版は要確認）</td>
+</tr>
+<tr>
+<td>K181-3</td>
+<td>頭蓋内電極抜去術</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>K181の「2」（両側）とK181-2（交換術）は別物</strong>です。枝番「2」は両側植込み、「-2」は別の区分（交換）</li>
+<li>K181-4・K181-5は迷走神経刺激装置（次々回・第25回のVNS）、K181-6は頭蓋内電極植込術（てんかんの検査用の電極など）で、いずれもDBSとは別の区分</li>
+<li>通知では、薬物療法・他の外科療法・神経ブロックが効かない慢性難治性疼痛、振戦などの神経症状、てんかん治療が対象と書かれています</li>
+<li>刺激装置・リード・延長ケーブルは特定保険医療材料として別に算定される（材料価格は今回未確認）</li>
+<li>退院後、在宅で刺激装置を使う患者には「在宅振戦等刺激装置治療指導管理料」という在宅療養指導管理料があります（区分番号・点数は今回の検索では確認できず、最新版は要確認）</li>
+<li>麻酔料（L008 閉鎖循環式全身麻酔など）、画像診断は別に算定。DPC病院では入院部分は包括</li>
+</ul>
+<h2>現場で使われる言葉・略語</h2>
+<table>
+<thead>
+<tr>
+<th>言葉</th>
+<th>読み方</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DBS</td>
+<td>ディービーエス</td>
+<td>脳深部刺激療法</td>
+</tr>
+<tr>
+<td>STN</td>
+<td>エスティーエヌ</td>
+<td>視床下核。「STN-DBS」</td>
+</tr>
+<tr>
+<td>GPi</td>
+<td>ジーピーアイ</td>
+<td>淡蒼球内節</td>
+</tr>
+<tr>
+<td>Vim</td>
+<td>ブイアイエム／ヴィム</td>
+<td>視床腹中間核</td>
+</tr>
+<tr>
+<td>IPG</td>
+<td>アイピージー</td>
+<td>植込み型の刺激装置（パルス発生器）</td>
+</tr>
+<tr>
+<td>リード</td>
+<td>—</td>
+<td>脳に入れる電極</td>
+</tr>
+<tr>
+<td>エクステンション</td>
+<td>—</td>
+<td>延長ケーブル</td>
+</tr>
+<tr>
+<td>MER</td>
+<td>エムイーアール</td>
+<td>微小電極記録（術中に神経の活動を聞く）</td>
+</tr>
+<tr>
+<td>定位脳手術</td>
+<td>ていいのうしゅじゅつ</td>
+<td>座標で脳の深部を狙う手術</td>
+</tr>
+<tr>
+<td>フレーム</td>
+<td>—</td>
+<td>定位脳手術用に頭に固定する枠</td>
+</tr>
+<tr>
+<td>刺激調整</td>
+<td>しげきちょうせい</td>
+<td>電圧・頻度・使う電極を変えること。「プログラミング」とも</td>
+</tr>
+<tr>
+<td>オン／オフ</td>
+<td>—</td>
+<td>薬が効いている／切れている状態</td>
+</tr>
+<tr>
+<td>ウェアリング・オフ</td>
+<td>—</td>
+<td>薬の効き目が早く切れる日内変動</td>
+</tr>
+<tr>
+<td>ジスキネジア</td>
+<td>—</td>
+<td>薬が効きすぎて出る勝手な動き</td>
+</tr>
+<tr>
+<td>L-ドパテスト</td>
+<td>エルドパテスト</td>
+<td>薬への反応を見る術前の検査</td>
+</tr>
+<tr>
+<td>UPDRS</td>
+<td>ユーピーディーアールエス</td>
+<td>パーキンソン病の重症度の評価尺度</td>
+</tr>
+<tr>
+<td>本態性振戦</td>
+<td>ほんたいせいしんせん</td>
+<td>ふるえだけが出る病気</td>
+</tr>
+<tr>
+<td>ジストニア</td>
+<td>—</td>
+<td>筋肉が勝手にこわばる・ねじれる病気</td>
+</tr>
+</tbody>
+</table>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li><strong>「脳のペースメーカー」</strong>という比喩がわかりやすい（胸に電池、線が体の中を通る構造が心臓ペースメーカーに似ている）。ただし心臓のように「拍動を代わりに作る」わけではない点は補足を</li>
+<li>一番インパクトがあるのは<strong>スイッチのオン／オフでふるえが止まる・戻る</strong>場面。実際の患者映像を使う場合は、必ず本人の同意と施設の許諾、監修を</li>
+<li>「手術中に患者が起きて話す」は視聴者の関心が高いが、<strong>怖さをあおらず</strong>、なぜ起きている必要があるのか（効果と副作用をその場で確かめる）を説明する構成に</li>
+<li>「パーキンソン病が治る手術」と誤解させないこと。「薬が効いている良い時間を長くする」と言い換える</li>
+<li>「効く症状／効きにくい症状」（ふるえ・こわばり・薬の波は効きやすい、すくみ・転倒・話しにくさ・認知は効きにくい）は、期待しすぎを防ぐ大事な情報</li>
+<li>生活編（電池交換、充電、空港、MRI）はQ&amp;A形式の短い動画にしやすい</li>
+<li>脳神経内科と脳神経外科のチーム医療、刺激調整の外来も描くと現実に近い</li>
+</ul>
+<h2>参考動画リンク</h2>
+<ul>
+<li><a href="https://www.mayoclinic.org/ar/connected-care/a-game-changing-treatment-for-parkinsons-disease/vid-20531498?p=1" target="_blank" rel="noopener">Mayo Clinic｜A game-changing treatment for Parkinson's disease</a>：脳神経外科医 Kendall Lee 医師がDBSを解説（英語）</li>
+<li><a href="https://www.mayoclinic.org/medical-professionals/neurology-neurosurgery/videos/deep-brain-stimulation-precision-using-segmented-leads/VID-20457940" target="_blank" rel="noopener">Mayo Clinic｜Deep brain stimulation precision using segmented leads</a>：医療者向け。方向を選べるリードの解説（英語）</li>
+<li><a href="https://www.bostonscientific.com/jp-JP/health-conditions/DBS/dbs_movies.html" target="_blank" rel="noopener">ボストン・サイエンティフィック｜DBS 患者さん向け動画</a>：植込み前の患者向け（はじめに／脳深部刺激療法とは／よくある質問）。メーカーの発信である点に留意</li>
+</ul>
+<p>病院や学会などメーカー以外の日本語の解説動画は、今回の検索では見つかりませんでした。</p>
+<h2>確認クイズ</h2>
+<p><strong>Q1.</strong> パーキンソン病のDBSで、効果の見込みを判断するのに最も重視されるのは？
+A. 発症してからの年数だけ　B. L-ドパ（薬）を飲んだときにどれだけ良くなるか　C. ふるえがあるかどうか</p>
+<p><strong>Q2.</strong> 視床のVimを刺激するDBSが最も得意とする症状は？
+A. ふるえ　B. 歩行のすくみ　C. 認知機能の低下</p>
+<p><strong>Q3.</strong> DBSの「両側の植込み」の区分番号は？
+A. K181-2　B. K181「2」　C. K181-4</p>
+<p>答え
+- Q1：**B**。薬への反応が良い人ほど手術の効果も大きい。L-ドパテストで確かめる
+- Q2：**A**。Vimはふるえに効くが、歩行やバランスには効かない
+- Q3：**B**。K181「2」両側 71,350点。K181-2は交換術、K181-4は迷走神経刺激装置植込術</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.huhp.hokudai.ac.jp/wp-content/uploads/2020/05/DBS.pdf" target="_blank" rel="noopener">脳深部刺激療法（DBS）説明資料（北海道大学病院）</a></li>
+<li><a href="https://www.bostonscientific.com/jp-JP/health-conditions/DBS/DBS-04.html" target="_blank" rel="noopener">DBSの治療の流れ（ボストン・サイエンティフィック）</a></li>
+<li><a href="https://www.bostonscientific.com/jp-JP/health-conditions/DBS/DBS-05.html" target="_blank" rel="noopener">DBS 治療後の生活（ボストン・サイエンティフィック）</a></li>
+<li><a href="https://www.bostonscientific.com/jp-JP/health-conditions/DBS/dbs_movies.html" target="_blank" rel="noopener">DBS 患者さん向け動画（ボストン・サイエンティフィック）</a></li>
+<li><a href="https://www.medtronic.com/content/dam/medtronic-wide/public/asia-pacific/japan/products/neurological/dbs-parkinsons-disease-ja.pdf" target="_blank" rel="noopener">パーキンソン病に対するDBS 医療者向け資料（メドトロニック）</a></li>
+<li><a href="https://www.aichi.med.or.jp/webcms/wp-content/uploads/2022/06/69_1_p83-88.pdf" target="_blank" rel="noopener">進行期パーキンソン病に対する視床下核脳深部刺激療法（現代医学 69巻1号、愛知医科大学 斎木英資）</a></li>
+<li><a href="https://www.neurology-jp.org/guidelinem/pdgl/sinkei_pdgl_2011_10.pdf" target="_blank" rel="noopener">パーキンソン病治療ガイドライン2011 手術療法（日本神経学会）</a></li>
+<li><a href="https://medicalnote.jp/contents/160318-001-PQ" target="_blank" rel="noopener">脳深部刺激療法とは（メディカルノート、片山容一先生）</a></li>
+<li><a href="https://www.ninds.nih.gov/health-information/disorders/deep-brain-stimulation-movement-disorders" target="_blank" rel="noopener">Deep Brain Stimulation (DBS)（NINDS）</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6071984/" target="_blank" rel="noopener">Towards unambiguous reporting of complications related to deep brain stimulation surgery（PLOS ONE 2018, PMC）</a></li>
+<li><a href="https://mdedge.com/content/deep-brain-stimulation-aids-quality-life-pd" target="_blank" rel="noopener">Deep brain stimulation aids quality of life in PD（MDedge、Deuschl らのNEJM 2006試験の報道）</a></li>
+<li><a href="https://www.mayoclinic.org/ar/connected-care/a-game-changing-treatment-for-parkinsons-disease/vid-20531498?p=1" target="_blank" rel="noopener">A game-changing treatment for Parkinson's disease（Mayo Clinic 動画）</a></li>
+<li><a href="https://recenavi.net/2026/K/K181.html" target="_blank" rel="noopener">K181 脳刺激装置植込術｜e-診療報酬点数表 2026（レセプト算定ナビ）</a></li>
+<li><a href="https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa10/r08i2a_sec1/r08i2a1_sub3/" target="_blank" rel="noopener">令和8年 第3款 神経系・頭蓋（しろぼんねっと）</a></li>
+</ul>
+<blockquote>
+<p>医学的判断の根拠にはせず、動画で使う際は専門家の監修を受けてください。</p>
+</blockquote></article><div class="pager"><a href="sp2-blocks.html">← 特別回 麻酔＋神経ブロック</a><span></span></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>
