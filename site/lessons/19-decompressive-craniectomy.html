@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第19回 減圧開頭術（外減圧）｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="cur">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-12-03　分野：脳神経外科</div><article><h1>第19回 減圧開頭術（外減圧）</h1>
+<p>読み方：げんあつかいとうじゅつ（がいげんあつ）</p>
+<blockquote>
+<p>配信日：2026-12-03 ／ <a href="https://claude.ai/code/session_01Tv91JHUVWQ2MLVntG39XQv" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>脳がひどく腫れて頭の中の圧（頭蓋内圧）が上がり、命が危ないときに、頭の骨を大きく外して脳が外側へふくらむ逃げ場を作る手術です。病気そのものを治す手術ではなく「時間をかせいで命を守る」ための手術で、外した骨はあとで戻します（第20回 頭蓋形成術）。</p>
+<h2>どんな時に必要になるか</h2>
+<p><strong>病気の成り立ち</strong></p>
+<ul>
+<li>頭蓋骨は固い箱。中の脳がむくむ（脳浮腫）と逃げ場がなく、頭蓋内圧が上がる</li>
+<li>圧が上がると脳に血液が届きにくくなり、さらに腫れる悪循環に。最後は脳が押し出される「脳ヘルニア」で呼吸や意識の中枢が圧迫され、命にかかわる</li>
+<li>外減圧は、箱のふたの一部を外して圧を逃がす発想</li>
+</ul>
+<p><strong>主な対象</strong></p>
+<ul>
+<li><strong>広い範囲の脳梗塞（悪性中大脳動脈梗塞）</strong>：太い血管（中大脳動脈など）が詰まり、片側の大脳の広い範囲が梗塞になって、数日のうちに強く腫れる</li>
+<li><strong>重症の頭部外傷</strong>：脳挫傷・びまん性の脳の腫れ、急性硬膜下血腫など。血腫を取った後に脳が腫れて骨を戻せないときにも行う</li>
+<li>そのほか：脳出血、くも膜下出血、脳炎などで脳が強く腫れた場合。小脳梗塞では後頭部の骨を外す「後頭蓋窩（こうとうがか）の減圧」を行う</li>
+</ul>
+<p><strong>手術を決める目安</strong></p>
+<ul>
+<li><strong>脳梗塞</strong>：欧州脳卒中学会（ESO）のガイドラインでは、18〜60歳で発症48時間以内なら「死亡や重い後遺症を減らすため減圧術を推奨（強い推奨）」、61歳以上でも48時間以内なら「死亡を減らすため検討を提案（弱い推奨）」。どちらも本人・家族との話し合いの上で決めることとされる。日本の脳卒中治療ガイドラインにも推奨があるが、今回は原文を確認できていない</li>
+<li><strong>頭部外傷</strong>：頭蓋内圧が20〜25mmHg以上で続くと段階的な治療を始める（日本の総説）。頭を上げる・鎮静・脳圧を下げる薬などで抑えきれない場合に外減圧を検討する。画像では、血腫・腫れ・正中線のずれ（正中偏位）、脳槽（脳の周りの髄液のすき間）の消失などを見る</li>
+<li>共通して見るもの：意識レベル（GCS・JCS）、瞳孔の左右差、麻痺の悪化、CTでの腫れと正中偏位</li>
+</ul>
+<p><strong>急ぐ度合い</strong></p>
+<ul>
+<li>緊急〜準緊急。脳梗塞では「腫れ切ってから」では遅いため、腫れのピークを予測して早めに決めることがある</li>
+<li>外傷では、血腫除去と同時に（1回目の手術で）行う場合と、ICUでの治療が効かずに後から行う場合がある</li>
+<li>急性硬膜下血腫の手術で「骨を戻す」か「外したままにする」かを比べた RESCUE-ASDH 試験（解析450人）では、1年後の障害の程度に差はなかった。2週間以内の追加の頭の手術は骨を戻した群14.6%・外した群6.9%、創部の合併症は3.9%・12.2%。どちらにも利点と欠点がある</li>
+</ul>
+<p><strong>手術しない場合</strong></p>
+<ul>
+<li>悪性中大脳動脈梗塞では、内科治療だけだと死亡率が高い。60歳以下を対象とした3試験の統合解析（134人）で、減圧術により死亡と「死亡または重い障害（mRS 5以上）」が減った</li>
+<li>61歳以上を対象にした DESTINY II 試験では、6か月後の死亡は減圧術群33%、内科治療群70%。ただし生存者の多くに重い障害が残る</li>
+</ul>
+<p><strong>手術以外の選択肢</strong></p>
+<ul>
+<li>頭を15〜30度上げる、鎮静、浸透圧利尿薬（マンニトール、高張食塩水）、脳室ドレナージ（第3回）で髄液を抜く、体温管理など</li>
+<li>外減圧は「これらで抑えきれない時の次の一手」という位置づけが多い</li>
+</ul>
+<p><strong>手術に至る典型的な流れ</strong></p>
+<ul>
+<li>脳梗塞：救急搬送 → CT・MRIで大きな梗塞 → 血栓回収（第6回）などの治療 → 数日以内に腫れが進み、意識が悪化 → 家族に説明 → 外減圧</li>
+<li>外傷：交通事故・転落 → CTで血腫・腫れ → 緊急開頭（血腫除去＋外減圧）、またはICUで頭蓋内圧センサーを入れて管理 → 圧が下がらず外減圧</li>
+</ul>
+<p><a href="../figures/19/fig1_mechanism.png" target="_blank"><img alt="図1 外減圧のしくみ" src="../figures/19/fig1_mechanism.png" /></a></p>
+<h2>関係する解剖</h2>
+<ul>
+<li><strong>頭蓋骨</strong>：前頭骨・側頭骨・頭頂骨。外減圧ではこの3つにまたがる大きな範囲を外す（前頭側頭頭頂開頭）</li>
+<li><strong>硬膜</strong>：脳を包む丈夫な膜。骨だけ外しても硬膜が張っていると圧が逃げないため、硬膜も開いて広げる</li>
+<li><strong>側頭筋</strong>：こめかみの筋肉。骨窓を下（頭蓋底側）まで広げるためにめくる</li>
+<li><strong>大脳鎌・テント</strong>：脳を左右・上下に仕切る膜。腫れた脳がこの縁から押し出されるのが脳ヘルニア</li>
+<li><strong>浅側頭動脈</strong>：耳の前の動脈。皮膚の血流を保つため、切開の位置に気をつける</li>
+<li><strong>両側の減圧</strong>：両側の前頭部を外す方法（両側前頭減圧）もある</li>
+</ul>
+<h2>麻酔と体位</h2>
+<ul>
+<li>全身麻酔。多くはすでに気管挿管・人工呼吸でICUにいる状態から手術室へ</li>
+<li>あお向けで、頭を反対側に向ける（片側の場合）。頭を固定具で支える</li>
+</ul>
+<h2>手術の流れ</h2>
+<p><a href="../figures/19/fig2_steps.png" target="_blank"><img alt="図2 外減圧のステップ" src="../figures/19/fig2_steps.png" /></a></p>
+<ol>
+<li>髪を剃り、消毒。耳の前から頭頂・後方へ大きな弧を描いて皮膚を切る</li>
+<li>側頭筋ごと皮膚をめくる</li>
+<li>ドリルで骨に穴をあけ、つないで大きな骨片（骨弁）を外す。重症頭部外傷では、骨窓は「12×15cm以上、または直径15cm」とする指針がある（米国 Brain Trauma Foundation の推奨として総説に引用）</li>
+<li>頭蓋底に近い側頭部の骨をさらに削り、下まで十分に減圧する</li>
+<li>硬膜を切り開く。血腫があれば除去し、止血</li>
+<li>人工硬膜や筋膜を当てて、ゆとりをもたせて縫う（硬膜形成）</li>
+<li>外した骨は戻さず、保存する（冷凍保存や腹部の皮下に埋めて保存するなど、方法は施設による）</li>
+<li>ドレーンを入れ、皮膚を縫って閉じる。頭蓋内圧センサーを入れることもある</li>
+</ol>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>手術時間・入院日数は、もとの病気と重症度で大きく違い、今回は信頼できる数値を確認できなかった</li>
+<li>重症のため、術後はICUでの管理を経て、急性期病院の入院は長めになりやすい。リハビリのため回復期リハビリテーション病院へ転院する流れが多い</li>
+<li>骨を戻す頭蓋形成術（第20回）は、腫れが引いて状態が落ち着いてから、別の入院・手術で行う</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>管</strong>：人工呼吸の管、点滴、尿道カテーテル、頭のドレーン、場合により頭蓋内圧センサーや脳室ドレーン。ドレーンは数日で抜くことが多いが、全身状態で変わる</li>
+<li><strong>安静</strong>：頭を少し上げた姿勢で管理。骨のない側を下にして寝ないよう体位を工夫する</li>
+<li><strong>骨がない部分</strong>：皮膚1枚の下がすぐ脳。腫れている時期は盛り上がり、腫れが引くとへこむ。触れたりぶつけたりしないよう注意</li>
+<li><strong>食事</strong>：意識や飲み込みの状態に合わせて、経管栄養から始めることが多い</li>
+<li><strong>リハビリ</strong>：早期からベッド上で関節を動かすなどを開始。座る・立つ練習は保護帽（ヘルメット）を使って転倒時に頭を守る</li>
+<li><strong>退院（転院）の目安</strong>：全身状態が安定し、次の療養先（リハビリ病院など）が決まったとき</li>
+</ul>
+<p><a href="../figures/19/fig3_timeline.png" target="_blank"><img alt="図3 外減圧を受ける患者の典型的な流れ" src="../figures/19/fig3_timeline.png" /></a></p>
+<h2>合併症と副作用</h2>
+<p>外減圧の合併症は、もとの病気が重いぶん多い。システマティックレビュー（Kurland ら, 2015）では「およそ10人に1人が追加の治療や手術を要する合併症を起こしうる」とされる。</p>
+<p><strong>術中</strong></p>
+<ul>
+<li>出血（静脈洞の近くや頭蓋底側で）</li>
+<li>骨を外した途端に、反対側の出血や挫傷が広がることがある（圧迫で止まっていた出血が、圧が下がって出てくる）</li>
+</ul>
+<p><strong>術後早期</strong></p>
+<ul>
+<li><strong>出血の拡大</strong>：40人の報告で、58%に脳挫傷の新たな出現・拡大があった（総説より）</li>
+<li><strong>硬膜下水腫（こうまくかすいしゅ）</strong>：脳の表面に髄液がたまる。頭部外傷で27.4%、脳梗塞で12.5%（Kurland らのレビュー、総説で引用）</li>
+<li><strong>感染</strong>：表面の創部感染は約10%、深部の感染（膿瘍など）は4%弱、髄膜炎・脳室炎は約4%（同）</li>
+<li><strong>けいれん</strong>：報告で大きく異なる</li>
+<li><strong>脳のはみ出しによる損傷</strong>：骨窓の縁で脳が締め付けられる。骨窓が小さいと起きやすい</li>
+</ul>
+<p><strong>退院後・晩期</strong></p>
+<ul>
+<li><strong>水頭症</strong>：髄液の流れが悪くなる。報告により0.7〜86%と定義次第で大きく違う。VPシャント（第21回）が必要になることがある</li>
+<li><strong>陥没皮弁症候群（シンキングスキンフラップ症候群）／トレフィン症候群</strong>：腫れが引いて皮膚が大きくへこみ、頭痛・めまい・まひの悪化などが出る。約10%（Kurland ら）。頭蓋形成で改善することが多い</li>
+<li>頭蓋形成術に伴う合併症（骨の吸収・感染など、第20回）</li>
+</ul>
+<p><strong>重い後遺症の問題</strong></p>
+<ul>
+<li>外傷で頭蓋内圧が25mmHgを超えた患者を対象とした RESCUEicp 試験（408人）では、6か月後の死亡は手術群26.9%、内科治療群48.9%と減ったが、植物状態は8.5%と2.1%、重い障害も手術群で多かった</li>
+<li>つまり「命は助かるが重い障害が残る」人が増えうる。ここが説明の最も難しい点</li>
+</ul>
+<p><strong>薬の副作用</strong></p>
+<table>
+<thead>
+<tr>
+<th>薬</th>
+<th>目的</th>
+<th>主な副作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>浸透圧利尿薬（マンニトール、高張食塩水）</td>
+<td>脳の腫れを減らす</td>
+<td>脱水、電解質異常、腎機能悪化</td>
+</tr>
+<tr>
+<td>鎮静薬</td>
+<td>安静と脳の酸素消費を減らす</td>
+<td>血圧低下、呼吸抑制</td>
+</tr>
+<tr>
+<td>抗てんかん薬</td>
+<td>けいれん予防</td>
+<td>眠気、ふらつき、発疹</td>
+</tr>
+<tr>
+<td>抗菌薬</td>
+<td>感染予防・治療</td>
+<td>下痢、アレルギー</td>
+</tr>
+<tr>
+<td>全身麻酔薬</td>
+<td>麻酔</td>
+<td>血圧低下、吐き気</td>
+</tr>
+</tbody>
+</table>
+<p><strong>医師の説明でよくある言い方</strong></p>
+<ul>
+<li>「この手術は脳の病気そのものを治すものではなく、腫れによる圧迫から命を守るための手術です」</li>
+<li>「命が助かっても、重い麻痺や意識の障害が残る可能性が高いです。ご本人ならどう考えるかを一緒に考えてください」</li>
+<li>「外した骨は保存しておき、落ち着いたら戻す手術をします」</li>
+</ul>
+<p><strong>看護の観察ポイント</strong></p>
+<ul>
+<li>意識レベル、瞳孔、まひの変化（再出血・腫れの進行）</li>
+<li>骨のない部分の張り具合（盛り上がり→腫れ、へこみ→陥没皮弁）</li>
+<li>頭蓋内圧・脳灌流圧（センサーがある場合）、血圧</li>
+<li>ドレーンの量と性状、創部の発赤・浸出液（感染）</li>
+<li>けいれん、発熱、尿量・電解質（薬の影響）</li>
+<li>体位：骨のない側を下にしない、ヘルメットの装着、転倒・転落予防</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q. 頭の骨がなくて、脳はむき出しなの？</strong>
+A. いいえ。骨は外しますが、硬膜（または人工硬膜）と頭皮で覆われています。ただ骨という「よろい」がないので、ぶつけると脳に直接衝撃が伝わります。そのため保護帽を使います。</p>
+<p><strong>Q. 外した骨はどこにあるの？</strong>
+A. 病院によって違います。冷凍して保管する方法や、患者さん自身のおなかの皮膚の下に埋めておく方法があります。感染や骨の状態によっては、骨を戻さず人工の材料で作り直すこともあります（第20回）。</p>
+<p><strong>Q. 骨を外すだけで本当に圧が下がるの？</strong>
+A. 骨だけでは不十分で、硬膜も開いて広げることで脳がふくらむ余地ができます。外傷の DECRA 試験では、減圧群の頭蓋内圧が14.4mmHg、非減圧群が19.1mmHgと差がありました。</p>
+<p><strong>Q. 頭の形はずっとへこんだまま？</strong>
+A. 腫れている時期は盛り上がり、引くとへこみます。頭蓋形成術で骨を戻せば、形はおおむね元に近づきます。</p>
+<p><strong>Q. 手術すれば元どおりになる？</strong>
+A. 外減圧は命を守るための手術で、もとの脳梗塞や脳挫傷で傷んだ部分は治りません。生存率は上がりますが、重い障害が残ることが多い手術です。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：手術の目的（救命・圧を下げる）と限界（後遺症は残りうる）、しない場合の見通し、合併症、骨の保存と頭蓋形成が後日必要なこと。本人は意識がないことが多く、家族への緊急の説明が中心。「本人ならどう望むか（推定意思）」を一緒に考える</li>
+<li><strong>看護師</strong>：ICUでの管の多さ・面会の様子、骨のない部分の扱い、ヘルメット、長期化しうる入院とリハビリの見通し。家族の心理的な支え（意思決定の負担が大きい）</li>
+<li><strong>リハビリ職</strong>：早期からのリハビリと転院先の調整</li>
+<li><strong>医事課・医療ソーシャルワーカー</strong>：高額療養費（限度額適用認定証／マイナ保険証）、長期入院・転院、交通事故なら自賠責・第三者行為の届出、労災の場合の手続き、身体障害者手帳などの制度案内</li>
+</ul>
+<h2>診療報酬</h2>
+<p>令和8年版の点数（今日の臨床サポートで確認）。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K149「1」</td>
+<td>減圧開頭術 キアリ奇形、脊髄空洞症の場合</td>
+<td>28,280点</td>
+</tr>
+<tr>
+<td>K149「2」</td>
+<td>減圧開頭術 その他の場合</td>
+<td>26,470点</td>
+</tr>
+<tr>
+<td>K149-2</td>
+<td>後頭蓋窩減圧術</td>
+<td>31,000点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>脳梗塞・外傷などの外減圧は、通常 K149「2」その他の場合</li>
+<li>K149「1」（第30回のキアリ奇形）と K149-2（別の区分番号）を取り違えないこと。K149-2 はキアリ奇形を伴う脊髄空洞症に対して行った場合とされる</li>
+<li>血腫除去（K164 頭蓋内血腫除去術、第2回）と同時に行った場合の算定の扱いは、今回は通知を確認できなかったため医事で要確認</li>
+<li>後日の骨を戻す手術は K180 頭蓋骨形成手術（第20回）</li>
+<li>人工硬膜などは特定保険医療材料として別に算定</li>
+</ul>
+<h2>現場で使われる言葉</h2>
+<ul>
+<li><strong>外減圧（がいげんあつ）</strong>：減圧開頭術のこと。「DC」（ディーシー：decompressive craniectomy）とも</li>
+<li><strong>内減圧（ないげんあつ）</strong>：腫れたり傷んだりした脳の一部を切除して圧を下げること。外減圧と区別して使う</li>
+<li><strong>骨弁（こつべん）</strong>：外した骨片</li>
+<li><strong>骨窓（こつそう）</strong>：骨を外したあとの穴</li>
+<li><strong>硬膜形成（こうまくけいせい）</strong>：人工硬膜などで硬膜を広げて縫うこと</li>
+<li><strong>ICP</strong>（アイシーピー）：頭蓋内圧</li>
+<li><strong>CPP</strong>（シーピーピー）：脳灌流圧</li>
+<li><strong>ヘルニア</strong>：脳ヘルニア。脳が押し出されること</li>
+<li><strong>ミッドラインシフト／正中偏位</strong>：脳の正中線のずれ</li>
+<li><strong>悪性中大脳動脈梗塞</strong>：malignant MCA infarction。広い範囲の中大脳動脈梗塞で強く腫れるもの</li>
+<li><strong>頭蓋形成（クラニオプラスティ）</strong>：骨を戻す手術（第20回）</li>
+<li><strong>シンキングスキンフラップ</strong>：陥没皮弁症候群</li>
+<li><strong>GCS／JCS</strong>：意識レベルの尺度</li>
+</ul>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li>「脳を治す手術」ではなく「圧を逃がして命を守る手術」。目的をはっきり描く</li>
+<li>骨を外した部分は「むき出し」ではない。硬膜と頭皮で覆われていることを図で示す</li>
+<li>盛り上がり→へこみ→骨を戻す、という見た目の時間変化は分かりやすい教材になるが、実際の患者の写真は配慮が必要。模式図で</li>
+<li>「手術で助かった＝元気に戻る」とは限らない。後遺症の重さと家族の意思決定の重さを、煽らず誠実に扱う</li>
+<li>脳梗塞（年齢・48時間以内）と外傷（頭蓋内圧が下がらない）で、決め方の考え方が違う</li>
+<li>外したあと骨を戻す（第20回）までがひとつの物語。シリーズ構成にしやすい</li>
+<li>ヘルメット姿は、患者・家族の生活を伝える場面として印象的。撮影時は個人が特定されないように</li>
+</ul>
+<h2>参考動画</h2>
+<p>検索結果に出た英語の動画です。どれもページを開いて発信元を確認することができなかったため、使う前に発信元と内容を確かめてください。手術映像を含む可能性があります。</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=T3Luegf7j8w" target="_blank" rel="noopener">Overview of Decompressive Craniectomy（YouTube）</a></li>
+<li><a href="https://www.youtube.com/watch?v=Rn8PSEmGrcA" target="_blank" rel="noopener">ICP Management and Decompressive Craniectomy（YouTube）</a></li>
+<li><a href="https://www.youtube.com/watch?v=rut4b7BMFBE" target="_blank" rel="noopener">The Past, Present, and Future of Decompressive Craniectomy（YouTube）</a></li>
+</ul>
+<p>日本語の信頼できる解説動画は、今回の検索では見つかりませんでした。</p>
+<h2>確認クイズ</h2>
+<ol>
+<li>外減圧で、骨を外すだけでなく必ず行う大事な操作は？（骨をすぐ戻す／硬膜を開いて広げる／脳室に管を入れる）</li>
+<li>ESO ガイドラインで、悪性中大脳動脈梗塞の減圧術が「強く推奨」される年齢と時間の条件は？</li>
+<li>脳梗塞後の外減圧（キアリ奇形ではない）の診療報酬の区分と点数（令和8年）は？</li>
+</ol>
+<p>答え：① 硬膜を開いて広げる（硬膜形成）　② 18〜60歳で発症48時間以内　③ K149「2」その他の場合 26,470点</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://clinicalsup.jp/jpoc/shinryou.aspx?file=ika_2_10_1_3_1/k149.html" target="_blank" rel="noopener">K149 減圧開頭術（今日の臨床サポート、令和8年版）</a></li>
+<li><a href="https://clinicalsup.jp/jpoc/shinryou.aspx?file=ika_2_10_1_3_1/k149-2.html" target="_blank" rel="noopener">K149-2 後頭蓋窩減圧術（今日の臨床サポート、令和8年版）</a></li>
+<li><a href="https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa10/r08i2a_sec1/r08i2a1_sub3/" target="_blank" rel="noopener">第3款 神経系・頭蓋（しろぼんねっと、令和8年）</a></li>
+<li><a href="https://eso-stroke.org/wp-content/uploads/hemicraniectomy-210511.pdf" target="_blank" rel="noopener">ESO guidelines on decompressive surgery for space-occupying hemispheric infarction（2021）</a></li>
+<li><a href="https://www.cochrane.org/ja/CD003435/STROKE_ji-xing-xu-xie-xing-noy-zu-zhong-niokerunoy-fu-zhong-nowai-ke-de-jian-ya-shu" target="_blank" rel="noopener">急性虚血性脳卒中における脳浮腫の外科的減圧術（コクラン）</a></li>
+<li><a href="https://www.carenet.com/news/journal/carenet/37773" target="_blank" rel="noopener">中大脳動脈領域梗塞の減圧開頭術、高齢者でも有益/NEJM（ケアネット）</a></li>
+<li><a href="https://openaccess.sgul.ac.uk/id/eprint/108411" target="_blank" rel="noopener">Trial of Decompressive Craniectomy for Traumatic Intracranial Hypertension（RESCUEicp, NEJM 2016）</a></li>
+<li><a href="https://www.carenet.com/news/journal/carenet/56658" target="_blank" rel="noopener">外傷性急性硬膜下血腫、開頭術と減圧開頭術の比較（RESCUE-ASDH、ケアネット）</a></li>
+<li><a href="https://www.nms.ac.jp/sh/jmanms/pdf/015020071.pdf" target="_blank" rel="noopener">頭部外傷の病態と治療（日医大医会誌, 2019）</a></li>
+<li><a href="https://link.springer.com/doi/10.1007/s12028-015-0144-7" target="_blank" rel="noopener">Complications Associated with Decompressive Craniectomy: A Systematic Review（Neurocritical Care, 2015）</a></li>
+<li><a href="https://www.frontiersin.org/articles/10.3389/fneur.2018.00977/full" target="_blank" rel="noopener">Decompressive Craniectomy: complications review（Frontiers in Neurology, 2018）</a></li>
+<li><a href="https://www.jstage.jst.go.jp/article/scs/49/1/49_59/_article/-char/ja" target="_blank" rel="noopener">広範囲脳梗塞に対する外減圧術後の頭蓋骨形成術時に抗血栓薬は休止すべきか？（脳卒中の外科）</a></li>
+<li><a href="https://litfl.com/decompressive-craniectomy/" target="_blank" rel="noopener">Decompressive craniectomy（LITFL）</a></li>
+</ul></article><div class="pager"><a href="18-vs.html">← 第18回 聴神経腫瘍</a><a class="next" href="20-cranioplasty.html">第20回 頭蓋形成術 →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>

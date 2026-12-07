@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第15回 神経膠腫（グリオーマ）摘出術と覚醒下手術｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="cur">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-11-29　分野：脳神経外科</div><article><h1>第15回 神経膠腫（グリオーマ）摘出術と覚醒下手術</h1>
+<p>読み方：しんけいこうしゅ（グリオーマ）てきしゅつじゅつ と かくせいかしゅじゅつ</p>
+<blockquote>
+<p>配信日：2026-11-29 ／ <a href="https://claude.ai/code/session_01Tv91JHupmBrbGQugmR4THR" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>脳の中から生まれる代表的な悪性腫瘍「グリオーマ」を、頭を開けて（開頭して）できるだけ多く取り除く手術です。腫瘍が言葉や運動を担う場所の近くにあるときは、手術の途中で患者さんに目を覚ましてもらい、会話や手足の動きを確かめながら取る「覚醒下手術」を行います。目標は「機能を守りながら最大限に取る」ことです。</p>
+<h2>どんな時に必要になるか</h2>
+<p><strong>病気の成り立ち</strong></p>
+<ul>
+<li>神経膠腫は、神経細胞を支える「グリア細胞」から発生する腫瘍。主に星細胞腫（せいさいぼうしゅ）と乏突起膠腫（ぼうとっきこうしゅ）に分かれ、グレード1〜4で悪性度を表す</li>
+<li>脳腫瘍にはほかのがんのようなTNM分類・ステージ分類がなく、グレードで表す</li>
+<li>グレード4の星細胞腫が「膠芽腫（こうがしゅ）」で、最も治療が難しい</li>
+<li>現在の分類（WHO 2021年版）は、顕微鏡の所見に加えて遺伝子の型（IDH変異、1p/19q共欠失など）で決まる</li>
+<li>最大の特徴は「しみ込むように広がる（浸潤）」こと。周りの脳との境目がはっきりせず、MRIで全部取れたように見えても細胞が残る</li>
+</ul>
+<p><strong>どれくらい多いか（がん情報サービス）</strong></p>
+<ul>
+<li>2023年に全国で診断された悪性脳腫瘍（小児を含む）は5,777例</li>
+<li>全国がん登録（2016〜2019年）では、膠芽腫は脳腫瘍全体の7.0%、診断時の年齢の中央値は69歳。星細胞腫（グレード2）は1.2%・49歳、乏突起膠腫（グレード2）は0.6%・46歳</li>
+</ul>
+<p><strong>症状（手術を考えるきっかけ）</strong></p>
+<ul>
+<li>腫瘍の場所による症状：手足の麻痺、言葉が出ない・理解できない、認知機能の低下、けいれん発作</li>
+<li>頭の中の圧が上がる症状（頭蓋内圧亢進）：頭痛、吐き気、意識障害。朝起きたときや昼寝のあとに強いことがある</li>
+<li>てんかん発作で見つかることも多い</li>
+</ul>
+<p><strong>手術を決める基準</strong></p>
+<ul>
+<li>グリオーマが疑われれば、グレードにかかわらず手術（摘出または生検）が基本。組織を取らないと最終診断ができないため</li>
+<li>「摘出率が高いほど生存期間が長い」とされ、神経症状を悪化させない範囲で最大限に取るのが原則</li>
+<li><strong>摘出を目指す</strong>：手術で届く場所にあり、取ることで症状や頭の中の圧が改善する見込みがある</li>
+<li><strong>生検にとどめる</strong>：脳の深部（視床・脳幹など）や両側に広がる、全身状態が悪いなど、取るリスクが高い場合。針で組織だけ取る（定位生検）または内視鏡で取る</li>
+<li><strong>覚醒下手術を選ぶ</strong>：腫瘍が言語野・運動野など大事な場所の近くにある場合。とくに右利きの人の左前頭葉・側頭葉（言語の中心がある側＝優位半球）の腫瘍</li>
+<li>覚醒下手術は、会話ができる・指示に従える・長時間の姿勢に耐えられることが前提。実施できる施設は限られる</li>
+</ul>
+<p><strong>緊急度とタイミング</strong></p>
+<ul>
+<li>多くは予定手術。MRIで見つかってから数日〜数週間で手術することが多い</li>
+<li>腫瘍やむくみで脳が圧迫され、意識が落ちているときは急いで手術することもある</li>
+<li>まずステロイドでむくみを、抗てんかん薬でけいれんを抑えて、状態を整えてから手術する流れが一般的</li>
+</ul>
+<p><strong>手術しない場合の経過</strong></p>
+<ul>
+<li>グリオーマは自然に治ることはなく、悪性度の高いものほど早く大きくなる</li>
+<li>低悪性度でも、年月をかけて悪性度の高い型に変わることがある</li>
+</ul>
+<p><strong>手術以外の選択肢・組み合わせ</strong></p>
+<ul>
+<li>手術のあとに放射線治療と薬物療法を追加するのが原則（手術だけで終わることは少ない）</li>
+<li>放射線：腫瘍と周りの約2cmを含めて、約6週間かけて照射（国立がん研究センター中央病院の説明）</li>
+<li>薬：テモゾロミド（飲み薬の抗がん薬）を放射線と同時に毎日飲み、その後も続ける（維持療法）</li>
+<li>腫瘍治療電場療法（頭に装置を貼って弱い電場をかける）を併用することがある</li>
+<li>再発時：ベバシズマブ（点滴の分子標的薬）、再手術、治験など</li>
+</ul>
+<p><a href="../figures/15/fig3_infiltration.png" target="_blank"><img alt="図3 なぜ取りきれないのか と 治療の流れ" src="../figures/15/fig3_infiltration.png" /></a></p>
+<p><strong>患者が手術に至るまでの典型的な流れ</strong></p>
+<ol>
+<li>けいれん・麻痺・言葉の異常・頭痛で救急または外来受診</li>
+<li>CT → 造影MRIで脳腫瘍が見つかる</li>
+<li>脳神経外科へ。必要に応じてPET（アミノ酸を使ったPETは広がりの確認に使われる）、機能MRI、神経線維を描く画像（トラクトグラフィ）</li>
+<li>覚醒下手術の候補なら、言語聴覚士などによる術前評価と課題の練習</li>
+<li>入院 → 手術 → 病理・遺伝子診断（1〜2週）→ 放射線・薬物療法</li>
+</ol>
+<h2>関係する解剖</h2>
+<p><a href="../figures/15/fig1_map.png" target="_blank"><img alt="図1 左脳を横から見た模式図" src="../figures/15/fig1_map.png" /></a></p>
+<ul>
+<li><strong>大脳の4つの葉</strong>：前頭葉（考える・話す・動かす）、頭頂葉（感覚）、側頭葉（聞く・記憶・言葉の理解）、後頭葉（見る）</li>
+<li><strong>運動野</strong>：前頭葉の後ろの帯。ここが傷つくと反対側の手足が麻痺する</li>
+<li><strong>感覚野</strong>：運動野のすぐ後ろ。しびれ・感覚の低下</li>
+<li><strong>ブローカ野</strong>：前頭葉の下の方。言葉を「話す」中枢</li>
+<li><strong>ウェルニッケ野</strong>：側頭葉の後ろ。言葉を「理解する」中枢</li>
+<li><strong>弓状束（きゅうじょうそく）などの神経線維</strong>：脳の表面だけでなく、深いところを走る「配線」も大事。表面を守っても配線を切れば症状が出る</li>
+<li><strong>優位半球</strong>：言語の中心がある側。右利きの人の多くは左脳。場所には個人差があり、だから手術中に一人ひとり確かめる</li>
+<li>脳そのものには痛みを感じる神経がない。痛みを感じるのは頭皮・骨膜・硬膜（一部）など</li>
+</ul>
+<h2>麻酔の種類と体位</h2>
+<p><strong>通常の摘出術</strong></p>
+<ul>
+<li>全身麻酔</li>
+<li>腫瘍の場所に合わせてあお向け・横向きなど。頭はピンで固定</li>
+<li>運動の通り道を守るため、電気刺激で筋肉の反応を見る「運動誘発電位（MEP）」などの術中モニタリングを併用</li>
+</ul>
+<p><strong>覚醒下手術</strong></p>
+<ul>
+<li>「眠る → 起きる → 眠る」の順に麻酔の深さを変える方法がよく行われる（施設で方法は異なる）</li>
+<li>頭皮のピン固定部と切開部には局所麻酔</li>
+<li>起きている間は、患者さんの顔が見えて会話しやすい姿勢・配置を工夫。言語聴覚士、作業療法士・理学療法士が医師の指示で術中の評価に入ることがある（国立がん研究センター中央病院）</li>
+</ul>
+<p><a href="../figures/15/fig2_awake.png" target="_blank"><img alt="図2 覚醒下手術の流れ" src="../figures/15/fig2_awake.png" /></a></p>
+<h2>手術の流れ</h2>
+<ol>
+<li>麻酔・頭の固定・ナビゲーション（術前MRIと実際の頭の位置を合わせ、器具の先が画像上のどこにあるかを示す装置）の準備</li>
+<li>皮膚を切り、骨を外して（開頭）、硬膜を開く</li>
+<li>【覚醒下の場合】麻酔を浅くして覚醒。呼びかけに答えられるか、手足が動くかを確認</li>
+<li>【覚醒下の場合】脳の表面を弱い電気で刺激（マッピング）。刺激中に絵の名前が言えなくなる、言い間違える、手が止まるといった場所を「残す場所」として目印をつける</li>
+<li>顕微鏡で腫瘍を摘出。覚醒下では課題を続けてもらいながら、異変があればそこで止める</li>
+<li>補助手段：5-ALA（術前に飲む薬で、青紫の光を当てると腫瘍細胞が赤く光る）、術中MRI・CT、術中迅速病理診断（10〜30分程度で結果）</li>
+<li>止血し、再び麻酔を深くして（覚醒下の場合）、硬膜・骨・皮膚を閉じる</li>
+<li>必要に応じてドレーン（血液を外に出す細い管）を置く</li>
+</ol>
+<p>ポイント：覚醒下手術でも「ずっと起きている」とは限らず、起きているのはマッピングと摘出の大事な場面が中心。</p>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>手術時間：5時間以上かかることもある（オンコロ）。覚醒下では準備とマッピングでさらに長くなりやすい</li>
+<li>入院：合併症がなければ術後10日〜2週間程度（オンコロ、東京大学医学部附属病院）。がん情報サービスの冊子では「多くの場合、術後1週間程度で退院できる」</li>
+<li>抜糸：術後1〜1.5週間（東京大学医学部附属病院）</li>
+<li>退院後、または入院を続けたまま、約6週間の放射線治療とテモゾロミドへ進むことが多い</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>当日〜翌日</strong>：ICUや脳外科の重症病床で、意識・麻痺・言葉・瞳孔をこまめに確認</li>
+<li><strong>管</strong>：点滴、尿道カテーテル、（置いた場合は）頭のドレーン。ドレーンと尿道カテーテルは数日以内に抜くことが多い</li>
+<li><strong>食事</strong>：多くの場合、手術の翌日から食べられる（がん情報サービス）</li>
+<li><strong>安静・歩行</strong>：状態が安定していれば早めに座る・立つ練習を始め、トイレ歩行へ</li>
+<li><strong>画像</strong>：術後早期にMRI・CTで出血の有無や摘出範囲を確認</li>
+<li><strong>症状の波</strong>：術後数日は脳のむくみで症状が一時的に悪くなることがあるが、多くは薬で改善する（がん情報サービス）</li>
+<li><strong>リハビリ</strong>：言語のリハビリは状態に応じて手術翌日から（国立がん研究センター中央病院）。運動の障害があれば理学療法・作業療法も</li>
+<li><strong>病理結果</strong>：多くは退院前に説明があり、術後の放射線・薬の方針が決まる</li>
+<li><strong>退院の目安</strong>：食事・歩行が安定し、けいれんがコントロールされ、創が問題ない。障害が残る場合はリハビリ病院への転院もある</li>
+</ul>
+<h2>合併症と副作用</h2>
+<p>頻度は腫瘍の場所・大きさ・施設で大きく異なる。ここでは確認できた数字のみを示す。</p>
+<p><strong>術中</strong></p>
+<ul>
+<li>出血、脳の腫れ</li>
+<li>覚醒下手術特有：電気刺激などによるけいれん発作（6研究・1,815人をまとめた解析で約8.4%）、吐き気、不安・混乱で課題が続けられない、呼吸の管理</li>
+<li>大事な場所を守るため、予定より腫瘍を残して終えることもある（「取りすぎない判断」）</li>
+</ul>
+<p><strong>術後早期</strong></p>
+<ul>
+<li>神経症状の悪化：麻痺、言葉の障害（失語）。むくみによる一時的なものが多く、数日〜数週で回復することが多い（札幌医科大学の症例紹介では一時的な麻痺が2週間で回復）。ただし残ることもある</li>
+<li>術後出血、脳梗塞、てんかん発作</li>
+<li>感染、髄液漏、創がうまく治らない（放射線や薬で治りにくくなる）</li>
+<li>ステロイドの副作用：血糖上昇、不眠、胃の不調</li>
+</ul>
+<p><strong>退院後・晩期</strong></p>
+<ul>
+<li><strong>再発</strong>：浸潤するため、悪性度の高いものでは再発することが多い</li>
+<li><strong>見通し（膠芽腫）</strong>：MSDマニュアル（2024年）では、従来の集学的治療での生存率は1年で約50%、2年で約25%、5年で約10〜15%、標準治療後の生存期間中央値は約13カ月。低悪性度で予後のよい型では10年を超えることもある</li>
+<li><strong>放射線の副作用</strong>：皮膚炎・脱毛・吐き気など（多くは照射後約1カ月で消える）。数カ月〜数年後に脳萎縮や放射線脳壊死</li>
+<li><strong>テモゾロミドの副作用</strong>：血球減少（感染しやすい・出血しやすい）、吐き気、便秘など。定期的な血液検査が必要</li>
+<li><strong>てんかん</strong>：抗てんかん薬を続けることが多い。運転の再開には病状と法律上の条件がかかわる</li>
+</ul>
+<p><strong>医師の説明でよくある言い方</strong></p>
+<ul>
+<li>「腫瘍は周りにしみ込んでいるので、手術だけで全部を取りきることはできません。できるだけ取って、残りを放射線と薬で抑えます」</li>
+<li>「言葉や手足の働きを守ることを優先します。そのために一部を残すことがあります」</li>
+<li>「最終的な診断は、取った組織の病理と遺伝子の検査で1〜2週間後に決まります」</li>
+</ul>
+<p><strong>看護師の観察ポイント</strong></p>
+<ul>
+<li>意識レベル、瞳孔、麻痺の左右差、言葉（名前が言えるか、指示が通じるか）</li>
+<li>けいれん発作の有無（いつ・どこから・何分）</li>
+<li>頭痛・吐き気・血圧（出血やむくみのサイン）</li>
+<li>ドレーンの量と色、創の状態</li>
+<li>血糖（ステロイド）、睡眠、気持ちの落ち込み・不安</li>
+<li>覚醒下手術後は「手術中の体験」への不安や疲労にも配慮</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q. 頭を開けている途中で起きるなんて、痛くないの？</strong>
+A. 脳そのものには痛みを感じる神経がないため、脳を触っても痛みはありません。痛みを感じる頭皮などには局所麻酔をします。ただし同じ姿勢が続くつらさや緊張はあるため、スタッフが声をかけ、音楽を聞けるようにしている施設もあります。</p>
+<p><strong>Q. 起きている間のことは覚えているの？</strong>
+A. 覚えている人もいれば、ぼんやりとしか覚えていない人もいます。麻酔の深さや方法で変わります。術前に練習した課題を手術中にもう一度行うので、「練習どおりだった」と話す患者さんもいます。</p>
+<p><strong>Q. 「全部取れました」と言われたのに、なぜ放射線や抗がん薬が必要なの？</strong>
+A. 「全部」は「MRIで見える部分は全部」という意味です。グリオーマは細胞が周りにしみ込んでいるため、見えない細胞が残ります。それを抑えるのが手術後の治療です。</p>
+<p><strong>Q. 脳を取ったら、その分だけ頭の働きが減るの？</strong>
+A. 腫瘍の部分はすでに正常に働いていないことが多く、取ること自体で機能が失われるとは限りません。問題は腫瘍の周りの「まだ働いている脳」で、そこを見極めるのが覚醒下手術やモニタリングの役割です。</p>
+<p><strong>Q. 脳腫瘍はほかの臓器に転移するの？</strong>
+A. グリオーマが脳の外に転移することはまれで、問題になるのは脳の中での広がりと再発です。逆に、肺がんなどが脳に転移したものは「転移性脳腫瘍」と呼ばれ、グリオーマとは別の病気です。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：病名の見込み（最終診断は病理・遺伝子検査後）、手術の目的（診断・摘出・症状改善）、摘出か生検か、覚醒下手術の必要性と内容、起こりうる神経症状とその見通し、術中に方針を変えて腫瘍を残す可能性、術後の放射線・薬物療法、再発の可能性と見通し。本人の意思決定能力が落ちていることもあり、家族同席での説明が多い</li>
+<li><strong>看護師</strong>：入院から退院までの流れ、術前の内服（抗てんかん薬・ステロイドを自己判断でやめない）、覚醒下手術で何が起こるかの説明と不安の聞き取り、術後の症状変化を伝えてもらうこと</li>
+<li><strong>言語聴覚士・リハビリ職</strong>：術前の評価と課題の練習、術中の役割、術後リハビリの見通し</li>
+<li><strong>診療放射線技師</strong>：術前の各種MRI・PET、（施設によって）術中MRI。金属や体内機器の確認</li>
+<li><strong>医事課</strong>：高額療養費制度（限度額適用認定証／マイナ保険証）、入院費の目安、DPC（包括払い）、放射線・抗がん薬が長期になる場合の外来費用、がん相談支援センターや就労・障害の制度の案内</li>
+</ul>
+<h2>診療報酬（令和8年度）</h2>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K169「1」</td>
+<td>頭蓋内腫瘍摘出術 松果体部腫瘍</td>
+<td>158,100点</td>
+</tr>
+<tr>
+<td>K169「2」</td>
+<td>頭蓋内腫瘍摘出術 その他のもの</td>
+<td>132,130点</td>
+</tr>
+<tr>
+<td>K169 注1</td>
+<td>脳腫瘍覚醒下マッピング加算</td>
+<td>4,500点</td>
+</tr>
+<tr>
+<td>K169 注2</td>
+<td>原発性悪性脳腫瘍光線力学療法加算</td>
+<td>18,000点</td>
+</tr>
+<tr>
+<td>K169 注3</td>
+<td>術中MRI撮影加算</td>
+<td>3,990点</td>
+</tr>
+<tr>
+<td>K154-3</td>
+<td>定位脳腫瘍生検術</td>
+<td>20,040点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>大脳のグリオーマの摘出は通常 K169「2」。「1」は松果体部（脳の中心近く）の腫瘍に限る</li>
+<li>注1・注2は施設基準の届出が必要</li>
+<li>注1（覚醒下マッピング）を算定する場合、K930 脊髄誘発電位測定等加算は算定できない</li>
+<li>注2は、タラポルフィンナトリウムを投与し、半導体レーザで光線力学療法（PDT）を行った場合</li>
+<li>注3は関係学会（日本術中画像情報学会）の「術中MRIガイドライン」を守った場合。算定できる条件（どの注と組み合わせるか）は告示原文で要確認。MRIの費用は別に算定できる</li>
+<li>覚醒下手術は2015年に保険収載（札幌医科大学脳神経外科）</li>
+<li>区分番号の注意：K169-2（内視鏡下脳腫瘍生検術）、K169-3（内視鏡下脳腫瘍摘出術）は K169 の枝番「2」「3」とは別の手術</li>
+<li>出典：ナレティ（令和8年度版、2026年11月7日更新の表示）。最新の告示・通知で要確認</li>
+</ul>
+<h2>現場で使われる言葉</h2>
+<ul>
+<li><strong>グリオーマ</strong>：神経膠腫</li>
+<li><strong>GBM</strong>（ジービーエム）：膠芽腫（glioblastoma）</li>
+<li><strong>アストロ</strong>：星細胞腫（astrocytoma）の略</li>
+<li><strong>オリゴ</strong>：乏突起膠腫（oligodendroglioma）の略</li>
+<li><strong>IDH</strong>（アイディーエイチ）：遺伝子の名前。変異の有無で分類と見通しが変わる</li>
+<li><strong>1p/19q共欠失</strong>：1番と19番の染色体の一部が両方欠けていること。乏突起膠腫の特徴</li>
+<li><strong>MGMT</strong>（エムジーエムティー）：テモゾロミドの効きやすさにかかわる遺伝子の目印</li>
+<li><strong>TMZ</strong>（ティーエムゼット）：テモゾロミド</li>
+<li><strong>覚醒下（かくせいか）／アウェイク</strong>：覚醒下手術</li>
+<li><strong>マッピング</strong>：電気刺激で脳の働きの地図を作ること</li>
+<li><strong>MEP</strong>（エムイーピー）：運動誘発電位</li>
+<li><strong>ナビ</strong>：ニューロナビゲーション</li>
+<li><strong>5-ALA</strong>（ファイブアラ）：腫瘍を光らせる薬</li>
+<li><strong>迅速（じんそく）</strong>：術中迅速病理診断</li>
+<li><strong>全摘（ぜんてき）／亜全摘（あぜんてき）／部分摘出／生検（せいけん）</strong>：取った量の言い方</li>
+<li><strong>摘出率</strong>：どれだけ取れたかの割合</li>
+<li><strong>優位半球（ゆういはんきゅう）</strong>：言語の中心がある側の脳</li>
+<li><strong>失語（しつご）</strong>：言葉の障害</li>
+<li><strong>浮腫（ふしゅ）</strong>：むくみ</li>
+<li><strong>FLAIR</strong>（フレア）：MRIの撮り方の一つ。腫瘍の広がりやむくみが白く写る</li>
+</ul>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li>「起きている手術」は強い画になるが、ずっと起きているわけではない。眠る→起きる→眠るの流れを正確に</li>
+<li>「痛くない理由」（脳に痛覚がない、頭皮は局所麻酔）をセットで説明すると、視聴者の不安と誤解が減る</li>
+<li>腫瘍を「きれいな丸いかたまり」で描かない。グリオーマはふちがぼやけてしみ込む。髄膜腫（次回）との違いを示すと理解が深まる</li>
+<li>「全部取れた＝治った」と言い切らない。術後治療と再発の可能性に触れる</li>
+<li>生存率の数字は型（グレード・遺伝子）で大きく違う。膠芽腫の数字をグリオーマ全体の数字として使わない</li>
+<li>術中の会話・課題の場面は、言語聴覚士などチームの存在を描くと現実に近い</li>
+<li>撮影時：術中の患者の顔・会話・モニター上の個人情報は特に配慮が必要。患者・家族の同意を個別に</li>
+</ul>
+<h2>参考動画</h2>
+<ul>
+<li><a href="https://www.mayoclinic.org/glioma-patient-story/vid-20129439" target="_blank" rel="noopener">Awake brain surgery for glioma: Kay's story（Mayo Clinic）</a>：グリオーマで覚醒下手術を受けた患者さんの体験（英語）</li>
+<li><a href="https://hopkinsmedicine.org/video/case-presentation-removal-of-a-glioma-in-awake-craniotomy-surgery" target="_blank" rel="noopener">Case Presentation: Removal of a Glioma in Awake Craniotomy Surgery（Johns Hopkins Medicine）</a>：言語野の腫瘍を覚醒下で摘出した症例を脳神経外科医が解説（英語）</li>
+<li><a href="https://www.youtube.com/watch?v=90Fc4TMPreU" target="_blank" rel="noopener">【脳腫瘍】覚醒下手術っていう脳が露出した状態で起こされる手術をした話【手術編】（YouTube）</a>：医療機関ではなく、手術を受けた本人（芸人）の体験談。医学的な内容は医療機関の情報で確認すること</li>
+</ul>
+<p>日本の医療機関による覚醒下手術の解説動画は、今回の検索では個別のURLを確認できなかった（東京大学脳神経外科には公式YouTubeチャンネルがある）。</p>
+<h2>確認クイズ</h2>
+<ol>
+<li>覚醒下手術で、手術の途中に患者さんを起こす一番の目的は？</li>
+<li>MRIで「全部取れた」ように見えても、手術後に放射線や薬が必要なのはなぜ？</li>
+<li>大脳のグリオーマを摘出し、覚醒下マッピングを行った場合の区分と点数（令和8年度）は？</li>
+</ol>
+<p>答え：① 言葉や手足の働きを担う場所を、会話や動作を確かめながら見極め、傷つけないようにするため　② グリオーマは周りの脳にしみ込むように広がり、見えない腫瘍細胞が残るから　③ K169「2」その他のもの 132,130点 ＋ 注1 脳腫瘍覚醒下マッピング加算 4,500点（施設基準の届出が必要）</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://ganjoho.jp/public/qa_links/brochure/pdf/115.pdf" target="_blank" rel="noopener">各種がん〔115〕でんし冊子 脳腫瘍〈成人〉（がん情報サービス, 2026年4月）</a></li>
+<li><a href="https://www.ncc.go.jp/jp/ncch/clinic/neurosurgery/020/index.html" target="_blank" rel="noopener">神経膠腫（グリオーマ）（国立がん研究センター中央病院 脳脊髄腫瘍科）</a></li>
+<li><a href="https://www.ncc.go.jp/jp/ncch/division/rehabilitation/050/index.html" target="_blank" rel="noopener">覚醒下手術でのリハビリテーション（国立がん研究センター中央病院）</a></li>
+<li><a href="https://web.sapmed.ac.jp/nsurg/medical_service/awake.html" target="_blank" rel="noopener">覚醒下手術（札幌医科大学 脳神経外科）</a></li>
+<li><a href="https://www.h.u-tokyo.ac.jp/neurosurg/gairai/brain-tumor.html" target="_blank" rel="noopener">脳腫瘍外来（東京大学医学部 脳神経外科）</a></li>
+<li><a href="https://medicalnote.jp/contents/160404-012-EW" target="_blank" rel="noopener">脳腫瘍の覚醒下手術について（メディカルノート）</a></li>
+<li><a href="https://oncolo.jp/cancer/brain_tumor-glioma-surgery" target="_blank" rel="noopener">神経膠腫（グリオーマ）の手術療法（オンコロ）</a></li>
+<li><a href="https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/頭蓋内および脊髄腫瘍/神経膠腫" target="_blank" rel="noopener">神経膠腫（MSDマニュアル プロフェッショナル版）</a></li>
+<li><a href="https://surgicalneurologyint.com/surgicalint-articles/risk-factors-and-predictors-of-intraoperative-seizures-during-awake-craniotomy-a-systematic-review-and-meta-analysis" target="_blank" rel="noopener">Risk factors and predictors of intraoperative seizures during awake craniotomy: A systematic review and meta-analysis（Surgical Neurology International, 2023）</a></li>
+<li><a href="https://knowlety.jp/ika/k169/" target="_blank" rel="noopener">K169 頭蓋内腫瘍摘出術（ナレティ, 令和8年度）</a></li>
+<li><a href="https://knowlety.jp/ika/k154-3/" target="_blank" rel="noopener">K154-3 定位脳腫瘍生検術（ナレティ, 令和8年度）</a></li>
+<li><a href="https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa10/r08i2a_sec1/r08i2a1_sub3/" target="_blank" rel="noopener">第3款 神経系・頭蓋（しろぼんねっと, 令和8年）</a></li>
+</ul></article><div class="pager"><a href="14-gammaknife.html">← 第14回 ガンマナイフ</a><a class="next" href="16-meningioma.html">第16回 髄膜腫摘出術 →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>

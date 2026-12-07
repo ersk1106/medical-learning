@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第14回 ガンマナイフ（定位放射線治療）｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="cur">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-11-28　分野：脳神経外科</div><article><h1>第14回 ガンマナイフ（定位放射線治療）</h1>
+<p>読み方：ガンマナイフ（ていい ほうしゃせん ちりょう）</p>
+<blockquote>
+<p>配信日：2026-11-28 ／ <a href="https://claude.ai/code/session_01Tv91JHkskZJreKDb9MDJp2" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>頭を切らずに、約200個のコバルト線源から出るガンマ線を病変の1点に集めて治療する、頭部専用の放射線治療です。「ナイフ」という名前ですが刃物は使いません。1回の照射で終わることが多く、入院は2泊3日程度です。</p>
+<h2>どんな時に必要になるか</h2>
+<h3>病気の成り立ちと考え方</h3>
+<ul>
+<li>病変そのものを取り出すのではなく、<strong>放射線で細胞や血管を少しずつ働かなくさせる</strong>治療です</li>
+<li>そのため効果は<strong>すぐには出ず、数か月〜数年かけて</strong>現れます（脳動静脈奇形は2〜3年）</li>
+<li>「取り切る」より「増やさない・止める」を目指すことが多い</li>
+</ul>
+<h3>主な対象（保険診療）</h3>
+<p>日本の保険診療の対象は、脳腫瘍・脳血管障害・三叉神経痛の一部です。</p>
+<table>
+<thead>
+<tr>
+<th>病気</th>
+<th>大きさの目安</th>
+<th>効果の目安（出典の数字）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>転移性脳腫瘍</td>
+<td>2cm以下が理想、2.5〜3cmが限界、個数は10個以下が目安</td>
+<td>腫瘍の制御率は一般に80%以上</td>
+</tr>
+<tr>
+<td>脳動静脈奇形（AVM）</td>
+<td>2.5〜3cmが限界</td>
+<td>2〜3年かけて80〜90%が完全に閉塞</td>
+</tr>
+<tr>
+<td>聴神経腫瘍</td>
+<td>最大径2.5cm以下</td>
+<td>10年で約90%が増大停止または縮小</td>
+</tr>
+<tr>
+<td>髄膜腫</td>
+<td>最大径2.5cm以下</td>
+<td>10年で約90%が増大しない</td>
+</tr>
+<tr>
+<td>三叉神経痛</td>
+<td>薬で痛みを抑えにくいもの</td>
+<td>典型例で有効率80%以上</td>
+</tr>
+</tbody>
+</table>
+<p>ほかに神経膠腫、悪性リンパ腫、下垂体腫瘍、頭蓋咽頭腫、血管芽腫なども対象になりえます。本態性振戦・強迫性障害・てんかんは海外では行われていますが、日本では保険適用外です。</p>
+<h3>手術（開頭）ではなくガンマナイフを選ぶ理由</h3>
+<ul>
+<li>病変が小さい（およそ3cm以下）</li>
+<li>脳の深い場所や、大事な神経・血管の近くで、開頭手術の危険が高い</li>
+<li>高齢・持病などで全身麻酔が難しい</li>
+<li>転移が多数あり、一度にまとめて治療したい</li>
+</ul>
+<p>逆に、<strong>大きい病変・圧迫症状が強く今すぐ減圧が必要な場合・病理診断（組織をとって調べること）が必要な場合</strong>は開頭手術が優先されます。</p>
+<h3>緊急度とタイミング</h3>
+<ul>
+<li>基本は<strong>予定治療</strong></li>
+<li>転移性脳腫瘍は放っておくと大きくなるため、紹介から<strong>2週間以内の実施を目標</strong>にする施設もある（浅ノ川総合病院の例）</li>
+<li>聴神経腫瘍・髄膜腫など良性腫瘍は、小さければ「MRIで経過観察」も選択肢</li>
+</ul>
+<h3>手術しない場合の経過と、ほかの選択肢</h3>
+<ul>
+<li>転移性脳腫瘍：大きくなると麻痺・けいれん・頭痛などが出る。選択肢は開頭摘出、全脳照射、リニアックによる定位照射、薬物療法</li>
+<li>AVM：出血の危険が続く。選択肢は開頭摘出（第11回）、血管内治療、経過観察</li>
+<li>三叉神経痛：薬（カルバマゼピンなど）→効かなければ微小血管減圧術（第12回）またはガンマナイフ</li>
+</ul>
+<h3>典型的な流れ</h3>
+<ol>
+<li>がん治療中の検査や頭痛・難聴などでMRIを撮り、病変が見つかる</li>
+<li>主治医から放射線外科センターに紹介</li>
+<li>外来で説明・同意、日程決定</li>
+<li>入院（2泊3日が多い）→ 照射 → 退院</li>
+<li>数か月ごとにMRIで経過観察</li>
+</ol>
+<h2>関係する解剖</h2>
+<p><a href="../figures/14/fig1_principle.png" target="_blank"><img alt="図1 ガンマナイフの原理" src="../figures/14/fig1_principle.png" /></a></p>
+<ul>
+<li><strong>焦点（ターゲット）</strong>：腫瘍・AVMの塊（ナイダス）・三叉神経の根元など</li>
+<li><strong>周りの大事な構造</strong>：視神経（目の神経）、脳幹、顔面神経・聴神経、海綿静脈洞など。ここにかかる線量を抑えるよう計画する</li>
+<li><strong>頭蓋骨</strong>：フレーム固定ではピンを骨に当てて頭を動かないようにする</li>
+<li>精度は<strong>±0.5mm</strong>とされる</li>
+</ul>
+<h2>麻酔の種類と体位</h2>
+<ul>
+<li><strong>局所麻酔</strong>（フレームのピンの部分）＋必要に応じて<strong>鎮静</strong></li>
+<li>全身麻酔は通常不要。全身麻酔が難しい人にも行えるのが利点</li>
+<li>体位：<strong>あおむけ</strong>で治療台に寝る。照射中は寝ているだけで痛みはない</li>
+<li>固定方法は2種類</li>
+</ul>
+<p><a href="../figures/14/fig3_fixation.png" target="_blank"><img alt="図3 頭の固定方法" src="../figures/14/fig3_fixation.png" /></a></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>フレーム固定</th>
+<th>マスク固定</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>方法</td>
+<td>額2か所・後頭部2か所にピンを当てる金属枠</td>
+<td>顔に合わせて作るプラスチックのマスク</td>
+</tr>
+<tr>
+<td>麻酔</td>
+<td>局所麻酔が必要</td>
+<td>不要・痛みなし</td>
+</tr>
+<tr>
+<td>特徴</td>
+<td>ずれにくい</td>
+<td>体を動かすとずれる可能性。通院治療ができる施設もある</td>
+</tr>
+</tbody>
+</table>
+<p>マスク固定は2015年に登場し、病状に応じて使い分けられています。</p>
+<h2>治療の流れ（ステップごと）</h2>
+<p><a href="../figures/14/fig2_flow.png" target="_blank"><img alt="図2 治療当日の流れ" src="../figures/14/fig2_flow.png" /></a></p>
+<ol>
+<li><strong>フレーム装着（約10分）</strong>：局所麻酔＋鎮静でピンを当てて固定</li>
+<li><strong>画像撮影</strong>：MRI（必要に応じCT）。AVMでは脳血管撮影も</li>
+<li><strong>治療計画（約1時間）</strong>：画像を座標にして、医師・診療放射線技師などが「どこに何グレイ当てるか」を設計。患者は病室で待つ</li>
+<li><strong>照射（通常1〜3時間、平均約3時間とする施設も）</strong>：全自動。寝ているだけ</li>
+<li><strong>フレームを外す</strong>：消毒・包帯。頭痛が出ても約1時間でおさまることが多い。約1時間安静の後は歩行・食事ができる</li>
+</ol>
+<p>線量の例：転移性脳腫瘍20〜24グレイ、AVM18〜20グレイ以上（千葉県循環器病センター）。</p>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>治療当日：フレーム装着から照射終了まで半日程度（照射は1〜3時間）</li>
+<li>入院：<strong>2泊3日</strong>が基本</li>
+<li>1日目：説明・神経診察・MRI</li>
+<li>2日目：フレーム装着・計画・照射</li>
+<li>3日目：退院</li>
+<li>マスク固定なら通院で治療できる施設もある</li>
+<li>費用の目安（横浜労災病院）：総額約60万円、3割負担で約20万円（高額療養費制度で上限あり）</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>管</strong>：点滴程度。ドレーンや尿道カテーテルは基本的に入らない</li>
+<li><strong>安静度</strong>：フレームを外して約1時間安静 → その後は歩行可</li>
+<li><strong>食事・トイレ</strong>：安静の後から可</li>
+<li><strong>リハビリ</strong>：通常不要</li>
+<li><strong>退院</strong>：翌日（治療の翌日）。通常の生活・仕事に戻れるとされる</li>
+<li><strong>外来</strong>：1〜3か月ごと、または3〜6か月ごとにMRI（施設により異なる）</li>
+</ul>
+<h2>合併症と副作用</h2>
+<h3>術中（当日）</h3>
+<ul>
+<li>ピンの部分の痛み・小さな出血、フレームを外した後の頭痛（約1時間で治まることが多い）</li>
+<li>鎮静薬による眠気・ふらつき</li>
+</ul>
+<h3>術後早期〜数か月</h3>
+<ul>
+<li><strong>脳浮腫（むくみ）</strong>：最も多い副作用。多くは無症状でMRIで見つかる。症状（頭痛・麻痺など）があればステロイドや浸透圧利尿薬</li>
+<li><strong>脱毛</strong>：頭皮の近くの病変で一時的に。数か月で生えてくる</li>
+<li><strong>聴神経腫瘍の一時的な増大</strong>：照射後6〜12か月に一時的に大きくなることがある（効いていないわけではない）</li>
+</ul>
+<h3>退院後・長期</h3>
+<ul>
+<li><strong>放射線壊死</strong>：3%以下（千葉県循環器病センター）。5年以上経って出ることは「ごくまれ」</li>
+<li><strong>聴神経腫瘍での聴力</strong>：約3分の1が失聴、約3分の1が低下、残りは不変</li>
+<li><strong>顔面神経麻痺</strong>：数%未満、永続するものは1%未満</li>
+<li><strong>水頭症</strong>：聴神経腫瘍の治療後に起こることがあり、シャント手術（第21回）が必要になる場合も</li>
+<li><strong>放射線による悪性腫瘍</strong>：極めてまれ（数千に1例程度と予想）</li>
+<li><strong>再発・効果不十分</strong>：転移性脳腫瘍で約20%は効果不十分、聴神経腫瘍で約10%は手術が必要になりうる</li>
+<li><strong>AVM</strong>：閉塞するまでの2〜3年間は出血の危険が残る</li>
+</ul>
+<h3>医師の説明の仕方の例</h3>
+<p>「切らない治療ですが、効果は時間をかけて出ます。むくみが出たら薬で抑えます。まれに数年後に放射線の影響が出ることがあるので、MRIで長く見ていきます」</p>
+<h3>看護の観察ポイント</h3>
+<ul>
+<li>ピン部の出血・痛み、フレーム除去後の頭痛・吐き気</li>
+<li>鎮静後の意識・ふらつき（転倒予防）</li>
+<li>退院指導：頭痛の悪化・麻痺・けいれんが出たらすぐ連絡、外来MRIの予定</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q1. 「ナイフ」なのに切らないの？</strong>
+切りません。メスで切ったように病変をピンポイントで処理できることから、こう呼ばれています。</p>
+<p><strong>Q2. 放射線が頭を通るのに、正常な脳は大丈夫？</strong>
+1本1本のガンマ線は弱く、約200本が重なる1点だけが強くなる仕組みです（虫めがねで日光を集めるイメージ）。ただし病変のすぐ近くの正常組織への影響はゼロではありません。</p>
+<p><strong>Q3. 治療のあと、髪は抜ける？吐く？</strong>
+ほとんどないとされます。頭皮に近い病変では一時的に抜けることがありますが、数か月で生えてきます。</p>
+<p><strong>Q4. 1回で終わるなら、なぜ何年も通院するの？</strong>
+効果がゆっくり出るためと、遅れて出る副作用（放射線壊死など）を見つけるためです。</p>
+<p><strong>Q5. 体から放射線が出るので家族に近づいてはいけない？</strong>
+照射は装置の中だけで行われ、患者の体が放射能を帯びるわけではありません。（体内に放射性物質を入れる治療とは別物です）</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：適応（なぜ開頭ではなくガンマナイフか）、効果が出るまでの時間、他の選択肢（開頭・リニアック・経過観察）、副作用（浮腫・壊死・聴力・顔面神経）、長期の経過観察</li>
+<li><strong>看護師</strong>：当日の流れ（フレーム装着・待ち時間・照射時間）、安静、退院後の注意と連絡の目安</li>
+<li><strong>診療放射線技師／医学物理士</strong>：固定具（マスク作製）、照射中は動かないこと、装置の音</li>
+<li><strong>医事課</strong>：費用の目安、高額療養費制度（限度額適用認定証）、一連の治療で1回の算定であること</li>
+</ul>
+<h2>診療報酬</h2>
+<table>
+<thead>
+<tr>
+<th>区分番号</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>M001-2</strong></td>
+<td>ガンマナイフによる定位放射線治療</td>
+<td><strong>50,000点</strong></td>
+</tr>
+<tr>
+<td>参考：M001-3「1」</td>
+<td>直線加速器による放射線治療（一連につき）定位放射線治療の場合</td>
+<td>63,000点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>令和8年の点数表掲載ページで確認（M001-2）。M001-3も令和8年度改定版のページで確認</li>
+<li><strong>一連</strong>：数か月間の一連の治療で複数回照射しても、算定は1回のみ</li>
+<li><strong>含まれるもの</strong>：フレーム装着に伴う麻酔、位置決めの画像診断・検査、放射線治療管理などは所定点数に含まれ、別に算定できない</li>
+<li>区分番号に注意：M001-2（ガンマナイフ）とM001-3（リニアック）は別の項目。M001-3の「1」は枝番</li>
+<li>施設基準などの詳細は告示・通知原文で要確認</li>
+</ul>
+<h2>現場で使われる言葉・略語</h2>
+<table>
+<thead>
+<tr>
+<th>言葉</th>
+<th>読み</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GK</td>
+<td>ジーケー</td>
+<td>ガンマナイフ</td>
+</tr>
+<tr>
+<td>SRS</td>
+<td>エスアールエス</td>
+<td>定位手術的照射（1回で照射）</td>
+</tr>
+<tr>
+<td>SRT</td>
+<td>エスアールティー</td>
+<td>定位放射線治療（分割して照射）</td>
+</tr>
+<tr>
+<td>Gy</td>
+<td>グレイ</td>
+<td>放射線の線量の単位</td>
+</tr>
+<tr>
+<td>リニアック</td>
+<td>リニアック</td>
+<td>直線加速器。X線で照射する装置</td>
+</tr>
+<tr>
+<td>フレーム</td>
+<td>フレーム</td>
+<td>頭を固定する金属の枠</td>
+</tr>
+<tr>
+<td>ナイダス</td>
+<td>ナイダス</td>
+<td>AVMの異常血管の塊</td>
+</tr>
+<tr>
+<td>放射線壊死</td>
+<td>ほうしゃせんえし</td>
+<td>照射後に遅れて起こる組織の傷み</td>
+</tr>
+<tr>
+<td>線量計画</td>
+<td>せんりょうけいかく</td>
+<td>どこに何グレイ当てるかの設計</td>
+</tr>
+</tbody>
+</table>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li>「ナイフ＝切る」の誤解を最初に解くと、視聴者がつまずかない</li>
+<li>図1のような「たくさんの弱い光線が1点で重なる」アニメーションが最も伝わる</li>
+<li>実際の治療シーンは<strong>ピン固定の場面</strong>が視覚的に強いので、マスク固定との対比で不安をやわらげる構成に</li>
+<li>「効果が出るのは数か月〜数年後」は誤解されやすい。「治療したのに大きくなった（聴神経腫瘍の一時的増大）」も台本に入れると親切</li>
+<li>数字は疾患ごとに違うので、「効果80〜90%」をまとめて言わない</li>
+</ul>
+<h2>参考動画</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=RikGA0OX518" target="_blank" rel="noopener">脳神経外科ガンマナイフ説明動画（横浜労災病院公式YouTube）</a></li>
+<li><a href="https://www.youtube.com/watch?v=PeD1zGG5_MY" target="_blank" rel="noopener">名古屋共立病院 名古屋放射線外科センター（医療法人偕行会 公式チャンネル）</a>：Icon、マスクによる通院治療の紹介</li>
+</ul>
+<h2>確認クイズ</h2>
+<ol>
+<li>ガンマナイフの線源として使われるのは？（A. X線管　B. コバルト60　C. 陽子線）</li>
+<li>脳動静脈奇形にガンマナイフを行った場合、完全閉塞までの目安は？（A. 1週間　B. 2〜3か月　C. 2〜3年）</li>
+<li>M001-2を数か月の間に2回照射した場合、算定できる回数は？（A. 1回　B. 2回　C. 回数ではなく日数で算定）</li>
+</ol>
+<h3>答え</h3>
+<ol>
+<li>B（約200個のコバルト60線源）</li>
+<li>C（2〜3年かけて80〜90%が閉塞）</li>
+<li>A（一連の治療で1回のみ）</li>
+</ol>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.pref.chiba.lg.jp/junkan/shinryoka/gamma/index.html" target="_blank" rel="noopener">ガンマナイフ治療部｜千葉県循環器病センター</a></li>
+<li><a href="https://medicalnote.jp/contents/190401-005-OB" target="_blank" rel="noopener">転移性脳腫瘍に対する定位放射線照射（ガンマナイフ、リニアック）の適応基準とは？｜メディカルノート（浅ノ川総合病院 光田幸彦先生）</a></li>
+<li><a href="https://medicalnote.jp/contents/190401-006-KV" target="_blank" rel="noopener">転移性脳腫瘍に対する定位放射線治療の具体的な流れ｜メディカルノート</a></li>
+<li><a href="https://medicalnote.jp/contents/150730-000001-GNKQLU" target="_blank" rel="noopener">ガンマナイフとは―治療の仕組みと費用について｜メディカルノート（横浜労災病院 周藤高先生）</a></li>
+<li><a href="https://medicalnote.jp/nj_articles/241227-001-DK" target="_blank" rel="noopener">患者の負担を減らす放射線治療―ガンマナイフの仕組みやメリット・デメリット｜メディカルノート</a></li>
+<li><a href="https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa12/r08i2c_sec1/r08i2c1_M001_2.html" target="_blank" rel="noopener">M001-2 ガンマナイフによる定位放射線治療（令和8年）｜しろぼんねっと</a></li>
+<li><a href="https://knowlety.jp/ika/m001-3/" target="_blank" rel="noopener">M001-3 直線加速器による放射線治療（令和8年度診療報酬改定）｜ナレティ</a></li>
+</ul></article><div class="pager"><a href="13-mvd-hfs.html">← 第13回 MVD（顔面けいれん）</a><a class="next" href="15-glioma.html">第15回 グリオーマと覚醒下手術 →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第11回 脳動静脈奇形（AVM）摘出術｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="cur">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-11-25　分野：脳神経外科</div><article><h1>第11回 脳動静脈奇形（AVM）摘出術</h1>
+<p>読み方：のうどうじょうみゃくきけい（エーブイエム）てきしゅつじゅつ</p>
+<blockquote>
+<p>配信日：2026-11-25 ／ <a href="https://claude.ai/code/session_01Tv91JGbLk9DHX8v5eod4PG" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>脳の中で動脈と静脈が、毛細血管を通らずに直接つながってしまった「血管のかたまり（ナイダス）」を、頭を開けて丸ごと取り除く手術です。うまく取りきれれば根治が期待できる一方、場所によっては後遺症の危険が高いため、手術・カテーテル治療・放射線治療・経過観察のどれにするかを慎重に選びます。</p>
+<h2>どんな時に必要になるか</h2>
+<h3>病気の成り立ち</h3>
+<p><a href="../figures/11/fig1_avm.png" target="_blank"><img alt="図1 ふつうの血管とAVMの違い" src="../figures/11/fig1_avm.png" /></a></p>
+<ul>
+<li>ふつうは「動脈 → 毛細血管（細い網）→ 静脈」と流れ、毛細血管で勢いが弱まる</li>
+<li>AVMでは毛細血管がなく、動脈の勢いのまま静脈に流れ込む（短絡＝シャント）。静脈や異常血管に負担がかかり、破れると脳出血・くも膜下出血・脳室内出血になる</li>
+<li>生まれつきの血管の異常と考えられ、20〜40代の若い人に多い（国立循環器病研究センター）。若い人の脳出血では、まずこの病気が疑われる</li>
+</ul>
+<h3>症状</h3>
+<ul>
+<li>脳出血：診断例の50〜60%、けいれん発作：30〜40%（鶴巻温泉病院の解説）。中村記念病院の解説では「約2/3が出血、約1/4がてんかん発作」で発症</li>
+<li>頭痛。何も症状がなく、脳ドックなどで偶然見つかることもある</li>
+<li>出血すると、突然の頭痛・吐き気・まひ・言葉の障害など</li>
+</ul>
+<h3>出血の危険（数字の目安）</h3>
+<ul>
+<li>年間の出血率：おおむね2〜4%（国立循環器病研究センター）。出典により「2〜3%」「3〜4%」「2〜5%」と幅がある</li>
+<li>一度出血したAVMは再出血しやすい（1年以内の再出血率6%という解説もある：鶴巻温泉病院）</li>
+<li>出血すると約半数が死亡または重い障害に至る（メディカルノート、中山若樹医師）</li>
+</ul>
+<h3>手術を決める基準</h3>
+<p>手術のしやすさは「スペッツラー・マーチン分類（SM分類）」で考えます。</p>
+<p><a href="../figures/11/fig2_sm.png" target="_blank"><img alt="図2 スペッツラー・マーチン分類" src="../figures/11/fig2_sm.png" /></a></p>
+<ul>
+<li>大きさ（3cm未満1点／3〜6cm 2点／6cm超3点）＋場所（運動・言語など機能的に重要な脳なら1点）＋流出静脈（深部に流れるなら1点）＝グレードⅠ〜Ⅴ</li>
+<li>グレードⅠ・Ⅱ：手術で治しやすい。Ⅳ・Ⅴ：手術の危険が高く、経過観察や他の治療を含めて検討。445例の報告では、良好な結果（mRS 0〜2）がグレードⅠで92.8%、Ⅱで85.9%、Ⅳで52.5%、Ⅴで15.4%（Ren ら、PLoS ONE 2017）</li>
+<li>補助的に年齢・出血の有無・ナイダスのまとまり具合（SM補足分類）も考える</li>
+<li>直接手術が難しい例：5cm以上の大きいもの、血管の構造が複雑なもの、重要な機能部位にあるもの（鶴巻温泉病院）</li>
+<li>「合併症の発生率が数パーセント〜1割以内の条件で手術の対象」という考え方もある（メディカルノート、中山医師）</li>
+</ul>
+<h3>緊急／予定の区別</h3>
+<ul>
+<li><strong>破裂して大きな血腫があり意識が悪い</strong>：緊急開頭で血腫を取り、命を救うことを優先（中村記念病院）。AVM本体は、状態が落ち着いてから改めて治療することがある</li>
+<li><strong>破裂したが落ち着いている</strong>：再出血を防ぐため、準緊急〜数週以内に計画して治療することが多い（時期は施設・病状しだい）</li>
+<li><strong>未破裂</strong>：予定手術。そもそも治療するかどうかから相談する</li>
+</ul>
+<h3>未破裂AVMと「治療しない」という選択</h3>
+<ul>
+<li>国際的な比較試験 ARUBA（223人）では、未破裂AVMで「薬だけで経過をみる群」の死亡・脳卒中が10.1%、「治療を加えた群」が30.7%で、試験は早期に中止された（平均追跡33.3か月、Lancet 2014）</li>
+<li>ただし治療の内訳に手術が少ないことなどへの批判もあり、「手術に向いた低グレードのAVMは手術がよい」という意見も根強い。メディカルノートの中山医師も、欧州の研究で「血管内治療や放射線治療だけで終えた例は、何もしなかった例より結果が悪かった」とし、脳の表面にあるタイプは手術可能と述べている</li>
+<li>動画では「未破裂AVMは治療すべきかどうか自体が議論になっている」と伝えるのが正確</li>
+</ul>
+<h3>手術以外の選択肢</h3>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>ポイント</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>経過観察</td>
+<td>定期的な画像検査。出血リスクが低い・治療リスクが高いとき</td>
+</tr>
+<tr>
+<td>定位放射線治療（ガンマナイフなど）</td>
+<td>切らない。小さいもの向き（3cm以下、確実なのは2.5cm以下）。閉塞まで1〜5年、10〜20%は閉塞しない。閉塞までは出血の危険が残る（鶴巻温泉病院）</td>
+</tr>
+<tr>
+<td>血管内治療（塞栓術）</td>
+<td>足の付け根からカテーテルで接着剤（NBCA・Onyx）などを詰める。単独で完治するのは約2割（メディカルノート、寺田友昭医師）。多くは手術や放射線の前処置</td>
+</tr>
+<tr>
+<td>組み合わせ</td>
+<td>塞栓で小さくしてから摘出、または放射線。多くは段階的に治療</td>
+</tr>
+</tbody>
+</table>
+<h3>患者が手術に至るまでの典型的な流れ</h3>
+<ul>
+<li>出血例：救急 → CTで脳出血 → CTA／MRIでAVMを疑う → 脳血管撮影（カテーテル）で流入動脈・流出静脈を確認 → 緊急血腫除去または状態安定後に計画治療</li>
+<li>けいれん・偶然発見：脳神経外科外来 → MRI・脳血管撮影 → SM分類と本人の年齢・希望をもとに治療法を相談 → 必要なら術前塞栓 → 予定入院で摘出</li>
+</ul>
+<h2>関係する解剖</h2>
+<ul>
+<li>ナイダス：異常な血管のかたまり。脳の表面から深部へくさび形に入り込むことが多い</li>
+<li>流入動脈（フィーダー）：ナイダスに血液を送る動脈。中大脳動脈・前大脳動脈・後大脳動脈などの枝。1本とは限らない</li>
+<li>流出静脈（ドレナージ）：ナイダスから出る静脈。勢いのある動脈血が流れるため赤く太い（「赤い静脈」）。脳表の静脈か、深部の静脈か（SM分類の点数に関係）</li>
+<li>機能的に重要な部位（エロクエント）：運動野・感覚野・言語野・視覚野・視床・脳幹など</li>
+<li>合併する動脈瘤：流入動脈やナイダス内に動脈瘤ができることがあり、出血源になる</li>
+</ul>
+<h2>麻酔の種類と体位</h2>
+<ul>
+<li>全身麻酔（国立循環器病研究センター）</li>
+<li>体位はAVMの場所で変わる：前頭・側頭ならあお向けで頭を横に、後頭・小脳なら腹ばい（うつぶせ）や横向き。頭はピンで固定</li>
+<li>血圧を細かく管理するため、動脈ライン（腕の動脈の管）を入れる</li>
+<li>言語野近くでは、施設によっては覚醒下手術や神経モニタリング（第15回で扱う）</li>
+</ul>
+<h2>手術の流れ</h2>
+<p><a href="../figures/11/fig3_steps.png" target="_blank"><img alt="図3 摘出術の流れ" src="../figures/11/fig3_steps.png" /></a></p>
+<ol>
+<li><strong>（必要なら）術前塞栓</strong>：数日前〜前日などに、カテーテルで流入動脈を詰めて出血しにくくする。複数回に分けることも</li>
+<li><strong>開頭</strong>：ナビゲーション（GPSのような位置確認装置）で位置を確かめ、頭皮・骨を開け、硬膜を開く</li>
+<li><strong>流入動脈の処理</strong>：顕微鏡下で、ナイダスに入る動脈を1本ずつ凝固・切断（クリップを使うことも）</li>
+<li><strong>ナイダスの剥離</strong>：ナイダスの縁に沿って、周りの脳から少しずつ切り離す。深部の細い血管からの出血が一番の難所</li>
+<li><strong>流出静脈は最後</strong>：出口の静脈を先にふさぐと逃げ場を失った血液でナイダスがふくれて出血するため、必ず最後に処理</li>
+<li><strong>摘出・確認</strong>：一塊で取り出す。術中の血管撮影（ハイブリッド手術室）やICG蛍光撮影で残りがないか確認</li>
+<li><strong>止血・閉頭</strong>：血圧を少し上げても出血しないことを確かめ、硬膜・骨・皮膚を戻す</li>
+<li><strong>術後の血管撮影</strong>：取り残しがないかを確認（残っていると再出血の危険）</li>
+</ol>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>手術時間・入院日数は、確認した出典に具体的な数字がなかった。大きさ・場所・術前塞栓の有無で大きく変わるため、動画で示すときは施設の資料で確認する</li>
+<li>一般的には開頭手術の中でも長時間になりやすい手術。未破裂の小さなものと、出血後の重症例とでは入院期間がまったく違う（出血例はリハビリ病院への転院を含め長期になる）</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>ICU（集中治療室）・SCU</strong>：術後しばらく。血圧を低めにコントロールし、意識・まひ・けいれんを頻回に確認</li>
+<li><strong>管</strong>：動脈ライン、点滴、尿道カテーテル、頭の創部ドレーン（入れる場合）。ドレーンは一般に1〜2日で抜くことが多い（第2回参照。施設差あり）</li>
+<li><strong>安静度</strong>：最初はベッド上 → 状態を見て座る → 立つ → 歩く。進め方は医師の指示</li>
+<li><strong>食事</strong>：意識がはっきりしていて飲み込みに問題なければ、翌日以降から再開することが多い。飲み込みが心配な場合は嚥下評価から</li>
+<li><strong>トイレ</strong>：尿の管が抜けてから。最初は付き添いで</li>
+<li><strong>リハビリ</strong>：まひ・言語障害があれば早期から理学療法・作業療法・言語療法</li>
+<li><strong>けいれん対策</strong>：抗てんかん薬は治療後も通常すぐにはやめない（鶴巻温泉病院）</li>
+<li><strong>退院の目安</strong>：術後の血管撮影で取り残しがなく、歩行・身の回りのことが自立。障害が残れば回復期リハビリ病院へ転院</li>
+</ul>
+<h2>合併症と副作用</h2>
+<p>確認できた出典で数字があるものだけ数字を書いています。</p>
+<h3>術中</h3>
+<ul>
+<li>大量出血（深部の細い血管、静脈を早く処理した場合）</li>
+<li>周りの脳の損傷による、まひ・言語障害・視野障害</li>
+<li>輸血が必要になることがある</li>
+</ul>
+<h3>術後早期</h3>
+<ul>
+<li><strong>術後出血</strong>：取り残し、または「正常灌流圧突破（NPPB）」：長く低い血流に慣れていた周りの脳に急に血液が流れ込み、むくみや出血を起こす。予防のため血圧を低めに保つ</li>
+<li><strong>新たな神経症状</strong>：一時的なものと永続するもの。ある報告では術後早期の新たな症状39.3%、永続10.6%（重いもの7.3%）（JNNP掲載論文の抄録）</li>
+<li><strong>けいれん</strong></li>
+<li><strong>感染（髄膜炎・創部感染）、髄液漏</strong></li>
+<li><strong>術前塞栓による合併症</strong>：塞栓物質が正常な血管に流れて脳梗塞、出血</li>
+</ul>
+<h3>退院後</h3>
+<ul>
+<li><strong>取り残しからの再出血</strong>：術後の血管撮影で確認するのはこのため</li>
+<li><strong>けいれんが続く</strong>：若い人や発症から短い人ほど抑えやすい（鶴巻温泉病院）</li>
+<li><strong>子どもの再発</strong>：子どもでは、取りきったはずでも再発の報告がある（頻度は今回の出典で未確認）</li>
+<li>麻酔・薬の副作用：吐き気、抗てんかん薬の眠気・発疹など</li>
+</ul>
+<h3>医師の説明の仕方（例）</h3>
+<ul>
+<li>「取りきれれば出血の心配はほぼなくなりますが、場所が〇〇に近いので、手足の動きや言葉に障害が出る可能性があります」</li>
+<li>「何もしない場合の出血リスク（年数%が一生続く）と、手術のリスク（今この時点に集中）を比べて決めます」——若い人ほど「残りの人生の累積リスク」が大きくなる考え方</li>
+</ul>
+<h3>看護の観察ポイント</h3>
+<ul>
+<li>意識レベル、瞳孔、まひ、言葉、けいれん</li>
+<li>血圧（指示範囲を超えないか）——NPPB・術後出血の予防</li>
+<li>頭痛・吐き気の増強（出血・むくみのサイン）</li>
+<li>ドレーンの排液の量と色、創部</li>
+<li>術前塞栓をした日は、カテーテルを入れた足の付け根の出血・足の血の巡り</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q1. AVMは遺伝しますか？親のせい？</strong>
+多くは生まれつきの血管の形成異常とされますが、ほとんどは親から遺伝するものではありません。一部、遺伝性出血性毛細血管拡張症（オスラー病）のように遺伝する病気に合併することがあります。</p>
+<p><strong>Q2. ナイダスを取ったら、そこに流れていた血液はどうなる？</strong>
+ナイダスはもともと脳に酸素を渡していない「近道」なので、取っても脳の血の巡りは困りません。むしろ近道に奪われていた血液が周りの脳に戻ります（戻りすぎるのがNPPB）。</p>
+<p><strong>Q3. 取ったあとの穴はどうなる？</strong>
+空いたスペースには髄液がたまり、時間とともに周りの脳が少し寄ってきます。詰め物をするわけではありません。</p>
+<p><strong>Q4. 放射線で「消える」とはどういうこと？</strong>
+放射線で血管の壁が少しずつ厚くなり、年単位で内腔がふさがっていきます。すぐ消えるわけではなく、閉塞までは出血の危険が残ります。</p>
+<p><strong>Q5. 激しい運動や飛行機はダメ？</strong>
+未治療・治療途中の人の生活制限は、医師によって考え方が異なります。動画では「一律に禁止」と断定せず、主治医に確認するよう伝えるのが安全です。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：病名とSM分類、自然経過（年間出血率）、各治療（手術・塞栓・放射線・経過観察）の利点と危険、術前塞栓の要否、輸血、取り残し時の追加治療、代わりの方法を選んだ場合の見通し。未破裂では「治療しない」選択肢を対等に示す。若年者が多いので、就学・就労・妊娠の予定も話題になる</li>
+<li><strong>看護師</strong>：入院から退院までの流れ、ICUでの過ごし方、管の説明、けいれん時の対応、家族への連絡体制。説明内容を理解できているかの確認</li>
+<li><strong>技師</strong>：脳血管撮影・術中撮影・MRIの説明（造影剤アレルギー、腎機能、金属の確認）。放射線治療を選ぶ場合はフレーム固定や照射の流れ</li>
+<li><strong>医事課</strong>：高額療養費制度・限度額適用認定証、術前塞栓と摘出が別の入院になる場合の費用、難病・身体障害者手帳など公的支援の案内窓口（該当するかは要確認）</li>
+</ul>
+<h2>診療報酬（令和8年度）</h2>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K172「1」</td>
+<td>脳動静脈奇形摘出術 単純なもの</td>
+<td>141,830点</td>
+</tr>
+<tr>
+<td>K172「2」</td>
+<td>脳動静脈奇形摘出術 複雑なもの</td>
+<td>179,830点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>「2 複雑なもの」は、スペッツラー・マーチン分類（SM-Grade）3〜5の患者に、当該手術に十分な経験のある医師が行った場合に算定。画像所見と手術の概要を診療報酬明細書の摘要欄に記載する（通知）</li>
+<li>出典：ナレティ「K172 脳動静脈奇形摘出術」（令和8年度改定版、最終更新2026-11-07）。厚労省の告示原本での確認は今回できていないため、最新版は要確認</li>
+<li>術前塞栓術は手術とは別の手技で、脳血管内手術（K178、第5回参照）として扱われると考えられるが、AVMでの算定区分は今回の出典で未確認。医事課で確認を</li>
+<li>定位放射線治療（ガンマナイフ）は第14回で扱う</li>
+</ul>
+<h2>現場で使われる言葉・略語</h2>
+<table>
+<thead>
+<tr>
+<th>言葉</th>
+<th>読み方</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AVM</td>
+<td>エーブイエム</td>
+<td>脳動静脈奇形</td>
+</tr>
+<tr>
+<td>ナイダス（nidus）</td>
+<td>ないだす</td>
+<td>異常血管のかたまり（「巣」の意味）</td>
+</tr>
+<tr>
+<td>フィーダー</td>
+<td>ふぃーだー</td>
+<td>流入動脈</td>
+</tr>
+<tr>
+<td>ドレナー／ドレナージ</td>
+<td>どれなー</td>
+<td>流出静脈</td>
+</tr>
+<tr>
+<td>SM分類／SMグレード</td>
+<td>エスエム</td>
+<td>スペッツラー・マーチン分類</td>
+</tr>
+<tr>
+<td>エロクエント</td>
+<td>えろくえんと</td>
+<td>機能的に重要な脳の部位</td>
+</tr>
+<tr>
+<td>NPPB</td>
+<td>エヌピーピービー</td>
+<td>正常灌流圧突破（術後の脳のむくみ・出血）</td>
+</tr>
+<tr>
+<td>シャント</td>
+<td>しゃんと</td>
+<td>動脈から静脈への短絡</td>
+</tr>
+<tr>
+<td>塞栓術（エンボリ）</td>
+<td>そくせんじゅつ</td>
+<td>カテーテルで血管を詰める治療</td>
+</tr>
+<tr>
+<td>Onyx</td>
+<td>オニキス</td>
+<td>塞栓に使う液体の塞栓物質</td>
+</tr>
+<tr>
+<td>NBCA</td>
+<td>エヌビーシーエー</td>
+<td>塞栓に使う接着剤（医療用瞬間接着剤）</td>
+</tr>
+<tr>
+<td>DSA</td>
+<td>ディーエスエー</td>
+<td>脳血管撮影（デジタル・サブトラクション血管造影）</td>
+</tr>
+<tr>
+<td>SRS</td>
+<td>エスアールエス</td>
+<td>定位放射線手術（ガンマナイフなど）</td>
+</tr>
+<tr>
+<td>ARUBA</td>
+<td>アルーバ</td>
+<td>未破裂AVMの国際比較試験の名前</td>
+</tr>
+</tbody>
+</table>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li><strong>「動脈が先、静脈が最後」</strong>は、この手術の最大のルール。アニメーションで見せると一気にわかりやすくなる（図3）</li>
+<li><strong>「赤い静脈」</strong>：動脈血が流れているので静脈なのに赤い。術中映像の見どころとして説明すると伝わる</li>
+<li><strong>数字の扱い</strong>：年間出血率は出典で2〜5%と幅がある。「年に数%」「若い人ほど一生の累積が大きい」と表現し、1つの数字で断定しない</li>
+<li><strong>未破裂の治療は議論中</strong>：ARUBA試験の結果と、それへの反論の両方を紹介すると公平</li>
+<li><strong>治療は組み合わせが多い</strong>：「カテーテル → 手術」「カテーテル → ガンマナイフ」の段階的治療を時系列で見せる</li>
+<li><strong>若い患者が多い</strong>：就学・就職・妊娠など生活の話題と結びつけると共感を得やすい。ただし生々しい出血場面より模式図で</li>
+<li><strong>似た名前に注意</strong>：「硬膜動静脈瘻（dAVF）」「海綿状血管腫」は別の病気</li>
+</ul>
+<h2>参考動画</h2>
+<p>検索結果に出たものです。発信元（チャンネル）は今回、ページを開いて確認できなかったので、使う前に確認してください。</p>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=infIxjQdDxc" target="_blank" rel="noopener">若年性脳卒中の治療とは？脳動静脈奇形や海綿状血管腫、もやもや病について【総合東京病院】</a></li>
+<li><a href="https://www.youtube.com/watch?v=N0OUwdYlUPE" target="_blank" rel="noopener">《脳神経外科監修》脳動静脈奇形と硬膜動静脈婁</a></li>
+<li><a href="https://app.jove.com/ja/v/55522/comprehensive-endovascular-and-open-surgical-management-of-cerebral-arteriovenous-malformations" target="_blank" rel="noopener">Comprehensive Endovascular and Open Surgical Management of Cerebral Arteriovenous Malformations（JoVE、英語・手術映像を含む学術動画）</a></li>
+</ul>
+<h2>確認クイズ</h2>
+<ol>
+<li>AVMの摘出術で、流出静脈を最後に処理するのはなぜ？
+   - A. 静脈は細くて見つけにくいから
+   - B. 先にふさぐと血液の逃げ場がなくなり、ナイダスがふくらんで出血しやすいから
+   - C. 静脈は脳にとって重要でないから</li>
+<li>スペッツラー・マーチン分類で使わない要素はどれ？
+   - A. ナイダスの大きさ
+   - B. 流出静脈が深部に流れるか
+   - C. 患者の血圧</li>
+<li>令和8年度の点数表で、K172「2 複雑なもの」を算定できる条件として正しいのは？
+   - A. SM-Grade 3〜5の患者に、十分な経験のある医師が行った場合
+   - B. 手術時間が8時間を超えた場合
+   - C. 術前塞栓を行った場合</li>
+</ol>
+<p><strong>答え</strong>：1-B、2-C（場所が機能的に重要かどうかを加えた3つで採点）、3-A</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.ncvc.go.jp/hospital/pub/knowledge/disease/avm/" target="_blank" rel="noopener">脳動静脈奇形（国立循環器病研究センター病院）</a></li>
+<li><a href="https://www.sankikai.or.jp/tsurumaki/disease/brain/avm.html" target="_blank" rel="noopener">脳動静脈奇形（AVM）（鶴巻温泉病院）</a></li>
+<li><a href="http://nmh.or.jp/explanation/neurosurgery/ex05cerebral-arteriovenous-malformation/" target="_blank" rel="noopener">脳動静脈奇形（中村記念病院）</a></li>
+<li><a href="https://neurosur.yamanashi.ac.jp/sickness/stroke/avm.php" target="_blank" rel="noopener">脳動静脈奇形（山梨大学医学部附属病院 脳神経外科）</a></li>
+<li><a href="https://medicalnote.jp/contents/230123-003-HV" target="_blank" rel="noopener">脳動静脈奇形の治療（メディカルノート、中山若樹医師）</a></li>
+<li><a href="https://medicalnote.jp/contents/160418-078-XW" target="_blank" rel="noopener">脳動静脈奇形の治療（メディカルノート、寺田友昭医師）</a></li>
+<li><a href="https://www.msdmanuals.com/ja-jp/professional/07-神経疾患/脳卒中/脳動静脈奇形-avm" target="_blank" rel="noopener">脳動静脈奇形（AVM）（MSDマニュアル プロフェッショナル版）</a></li>
+<li><a href="https://www.msdmanuals.com/ja-jp/home/09-脳-脊髄-末梢神経の病気/脳卒中/脳動静脈奇形-avm" target="_blank" rel="noopener">脳動静脈奇形（AVM）（MSDマニュアル 家庭版）</a></li>
+<li><a href="https://radiopaedia.org/articles/spetzler-martin-arteriovenous-malformation-grading-system-2" target="_blank" rel="noopener">Spetzler-Martin AVM grading system（Radiopaedia）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4119885" target="_blank" rel="noopener">Medical management with or without interventional therapy for unruptured brain AVMs (ARUBA)（Lancet 2014、PMC）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5360342" target="_blank" rel="noopener">Microsurgery for intracranial arteriovenous malformation: Long-term outcomes in 445 patients（PLoS ONE 2017、PMC）</a></li>
+<li><a href="https://jnnp.bmj.com/content/65/4/547.abstract" target="_blank" rel="noopener">AVM術後の神経症状に関する報告（JNNP、抄録）</a></li>
+<li><a href="https://knowlety.jp/ika/k172/" target="_blank" rel="noopener">K172 脳動静脈奇形摘出術（ナレティ、令和8年度）</a></li>
+</ul></article><div class="pager"><a href="10-moyamoya.html">← 第10回 もやもや病</a><a class="next" href="12-mvd-tn.html">第12回 MVD（三叉神経痛） →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>

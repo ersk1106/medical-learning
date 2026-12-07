@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第20回 頭蓋形成術｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="cur">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-12-04　分野：脳神経外科</div><article><h1>第20回 頭蓋形成術（ずがいけいせいじゅつ）</h1>
+<blockquote>
+<p>配信日：2026-12-04 ／ <a href="https://claude.ai/code/session_01Tv91JFajWTx4NUj81xLzSu" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>減圧開頭術（外減圧、第19回）で外しておいた頭の骨を、脳の腫れが引いたあとに元の場所へ戻す手術です。自分の骨が使えないときは、CTから形を作った人工骨で穴をふさぎます。命を救うための「外す手術」と対になる、頭の形と守りを取り戻す「戻す手術」です。</p>
+<h2>どんな時に必要になるか</h2>
+<p><strong>病気の成り立ち</strong></p>
+<ul>
+<li>重い頭部外傷、大きな脳出血、広い範囲の脳梗塞などで脳が強く腫れると、頭蓋骨という硬い箱の中で圧が上がり、命にかかわる</li>
+<li>そこで骨を大きく外して脳の逃げ場を作るのが減圧開頭術（外減圧）。外した骨（骨弁：こつべん）は保存しておく</li>
+<li>命の危機を越えたあとも、骨のない部分は皮膚と筋肉だけで脳を覆っている状態。頭の形がへこみ、転んだときに脳を守るものがない</li>
+<li>骨がないことで、皮膚が大気に押されてへこみ、頭痛・めまい・意欲や運動機能の低下などが出ることがある。これを<strong>シンキングフラップ症候群</strong>（陥没皮弁症候群、トレフィン症候群ともいう）と呼ぶ。頭蓋形成術のあとに大きく改善することがあるとされる</li>
+</ul>
+<p><strong>手術を決める基準（時期の判断材料）</strong></p>
+<ul>
+<li>脳の腫れが引き、欠損部が外にふくらんでいない（画像と触診で確認）</li>
+<li>感染がない（傷・血液検査・発熱）</li>
+<li>傷（皮膚）がしっかり治っている</li>
+<li>全身状態が全身麻酔に耐えられる</li>
+<li>欠損部が大きくへこんでいる、シンキングフラップ症候群の症状がある場合は早めを検討することがある</li>
+<li>水頭症（髄液がたまる状態）があれば、シャント術（第21回）と順番や同時実施を検討する</li>
+</ul>
+<p><strong>急ぐ度合いとタイミング</strong></p>
+<ul>
+<li><strong>予定手術</strong>。緊急で行うことは基本的にない</li>
+<li>時期は施設と患者で大きく違う。外傷を対象にした研究のまとめでは、多くの研究が「減圧から90日以内」を早期と定義していた。59研究をまとめた別の解析では、減圧から形成までの間隔は39〜370日（中央値196日）と幅があった</li>
+<li>早期と晩期で合併症全体の頻度に統計的な差はなかった、という解析がある（早期24.4%、晩期21.3%）。結論はまだ一つに定まっていない</li>
+<li>日本の1施設の研究では、シンキングフラップ症候群が見られた人は、そうでない人より若く、減圧から形成までの期間が短かった（平均57日と84日）。著者は「若い人では早めの形成が機能回復につながる可能性」を述べている</li>
+</ul>
+<p><strong>手術しない場合の経過</strong></p>
+<ul>
+<li>骨がないまま生活することもできるが、頭のへこみが残り、転倒時に脳を守れない。外出時は保護帽（ヘルメット）が必要</li>
+<li>シンキングフラップ症候群が続くと、リハビリが進みにくいことがある</li>
+<li>全身状態が悪い、感染を繰り返す、本人・家族が希望しない場合は、形成しない選択もある</li>
+</ul>
+<p><strong>手術以外の選択肢</strong></p>
+<ul>
+<li>保護帽をかぶって経過をみる（形成術までのつなぎとしても使う）</li>
+<li>手術の方法としては、自分の骨を戻すか、人工骨を使うかの選択がある（図3）</li>
+</ul>
+<p><strong>患者が手術に至るまでの典型的な流れ</strong></p>
+<ol>
+<li>救急搬送 → 重症の脳出血・脳梗塞・頭部外傷で減圧開頭術（第19回）</li>
+<li>集中治療 → 一般病棟 → リハビリ（回復期リハビリ病院へ転院することも多い）</li>
+<li>骨がない期間は保護帽をかぶって生活・リハビリ</li>
+<li>外来または転院先から再び脳神経外科へ。CTで脳の腫れと欠損部を確認し、時期を決める</li>
+<li>予定入院して頭蓋形成術 → 再びリハビリへ</li>
+</ol>
+<p><a href="../figures/20/fig1_flow.png" target="_blank"><img alt="図1 外減圧から頭蓋形成までの流れ" src="../figures/20/fig1_flow.png" /></a></p>
+<h2>関係する解剖</h2>
+<p>外側から順に重なっている：</p>
+<ul>
+<li><strong>頭皮</strong>（髪の生えた皮膚）</li>
+<li><strong>側頭筋</strong>（そくとうきん：こめかみの、ものを噛むときに動く筋肉）。前頭側頭部の減圧では、この筋肉をめくって骨を外している</li>
+<li><strong>頭蓋骨</strong>（前頭骨・頭頂骨・側頭骨など）。外減圧では片側の大部分を外すことが多い</li>
+<li><strong>硬膜</strong>（こうまく：脳を包む厚い膜）。減圧時に切り開いて人工硬膜などで広げていることがある</li>
+<li><strong>脳</strong></li>
+</ul>
+<p>形成術では、前回の切開線から皮膚を開け、皮膚・筋肉と硬膜の間をはがして、骨を戻すスペースを作り直す。</p>
+<p><a href="../figures/20/fig2_section.png" target="_blank"><img alt="図2 頭蓋形成術の前と後（断面の模式図）" src="../figures/20/fig2_section.png" /></a></p>
+<h2>麻酔の種類と体位</h2>
+<ul>
+<li><strong>全身麻酔</strong></li>
+<li><strong>あお向け</strong>で、骨を戻す側が上になるよう頭を横に向け、肩の下に枕を入れる（前頭側頭部の場合）。頭は馬てい型の台に乗せるかピンで固定する</li>
+<li>髪は切開線の周りだけ剃る施設が多い</li>
+</ul>
+<h2>手術の流れ</h2>
+<ol>
+<li>麻酔、体位、消毒。抗菌薬を点滴（感染予防）</li>
+<li>前回と同じ切開線で皮膚を開ける</li>
+<li>皮膚・筋肉を、下の硬膜（または人工硬膜）から慎重にはがす。癒着していて、ここが一番手間がかかることがある。硬膜を傷つけると髄液が漏れるので、その場合は縫って修復する</li>
+<li>欠損部の骨の縁を出す</li>
+<li>保存しておいた自分の骨（冷凍保存なら解凍・洗浄、おなかの皮下に保存していたらその部分も切開して取り出す）か、人工骨を当てて形を合わせる</li>
+<li>硬膜をつり上げる糸をかけ、骨の下に血がたまる空間ができないようにする</li>
+<li>チタンの小さなプレートとねじ、または専用の固定具で骨を固定する</li>
+<li>必要に応じて皮下にドレーン（血を外に出す細い管）を置く</li>
+<li>筋肉・皮膚を縫って閉じる</li>
+</ol>
+<p><a href="../figures/20/fig3_materials.png" target="_blank"><img alt="図3 戻す骨の選択肢" src="../figures/20/fig3_materials.png" /></a></p>
+<p><strong>材料の話</strong></p>
+<ul>
+<li><strong>自家骨</strong>：外減圧で外した自分の骨。病院の冷凍庫で凍結保存するか、患者のおなかの皮下に埋めて保存する。日本の報告の一例として、抗菌薬（アミカシン）に浸して−16℃で凍結保存した方法がある</li>
+<li><strong>人工骨</strong>：CTデータから形を作る。ハイドロキシアパタイト（骨の成分に近いセラミック）、チタン（板や網）、PEEK（ピーク：硬い樹脂）、PMMA（骨セメント）などがある</li>
+<li>外傷の104例を比べたインドのランダム化比較試験では、手術部位の感染は冷凍保存骨で31.3%、皮下保存骨で5.6%だった（1か月の追跡）。1つの試験の結果で、施設の保存方法によって結果は変わりうる</li>
+</ul>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li><strong>手術時間</strong>：米国の大病院の患者向け説明では「通常3時間以内」。皮膚と硬膜の癒着が強い、おなかから骨を取り出す、などで長くなる</li>
+<li><strong>入院</strong>：同じ説明で、術後は観察ユニットで1泊したあと一般病床へ、平均5日ほど観察（必要なら延長）。日本では施設・リハビリ転院の有無で大きく変わる</li>
+<li><strong>回復</strong>：同じ説明で、通常1〜3か月。英国の病院の患者向け資料では、仕事は2〜3か月ほど休む人が多い、とされている</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>管</strong>：点滴、尿道カテーテル、皮下ドレーンが入ることがある。ドレーンは出てくる血の量を見て、数日以内に抜くのが一般的（施設の指示による）</li>
+<li><strong>検査</strong>：術後にCTを撮り、骨の位置と、骨の下や皮下に血がたまっていないかを確認する</li>
+<li><strong>安静度</strong>：麻酔から覚めて状態が安定すれば、ベッドの頭を上げる → 座る → 歩行の順に進める。もともと麻痺がある人は、前の段階のリハビリ内容に戻していく</li>
+<li><strong>食事・トイレ</strong>：麻酔の影響がなくなれば食事を再開。尿道カテーテルを抜いたらトイレへ（介助が必要な人は介助で）</li>
+<li><strong>リハビリ</strong>：骨が戻ると保護帽が不要になり、リハビリの制限が減る。シンキングフラップ症候群があった人は、ここで動きが良くなることがある</li>
+<li><strong>傷と髪</strong>：英国の病院の資料では、洗髪はやさしいシャンプーで術後72時間以降、毛染めは傷が完全に治ってから（通常2か月ほど）とされている。日本では抜糸（抜鈎）の時期とあわせて施設が指示する</li>
+<li><strong>退院の目安</strong>：傷に問題がない、CTで問題がない、痛みが落ち着いている。リハビリ病院へ戻る・転院する人も多い</li>
+<li><strong>退院後</strong>：激しい運動や接触のあるスポーツは6か月避ける（英国の資料）。運転は主治医に相談（てんかん発作の既往があるかどうかで判断が変わる）</li>
+</ul>
+<h2>合併症と副作用</h2>
+<p>頻度は対象・材料・施設で大きく違う。下の数字は「目安」。</p>
+<p><strong>まとめの数字（59研究をまとめた解析、頭蓋形成術全体）</strong></p>
+<table>
+<thead>
+<tr>
+<th>合併症</th>
+<th>頻度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>何らかの合併症</td>
+<td>24.6%</td>
+</tr>
+<tr>
+<td>感染</td>
+<td>10.0%</td>
+</tr>
+<tr>
+<td>骨の吸収（自家骨が溶けて薄くなる）</td>
+<td>14.2%（外傷19.7%、外傷以外9.8%）</td>
+</tr>
+<tr>
+<td>水頭症</td>
+<td>12.0%</td>
+</tr>
+<tr>
+<td>てんかん発作</td>
+<td>13.2%</td>
+</tr>
+<tr>
+<td>頭蓋内の出血（手術が必要な血腫）</td>
+<td>4.8%</td>
+</tr>
+</tbody>
+</table>
+<p>米国の大病院の説明でも「研究では合併症の可能性は40%近い」とされ、「傷が治れば終わり」の簡単な手術ではないことが分かる。</p>
+<p><strong>術中</strong></p>
+<ul>
+<li>出血</li>
+<li>硬膜の損傷 → 髄液漏</li>
+<li>皮膚と脳の癒着をはがす時の脳の損傷（まれ）</li>
+</ul>
+<p><strong>術後早期</strong></p>
+<ul>
+<li><strong>硬膜外血腫・皮下血腫</strong>：骨の下や皮膚の下に血がたまる。量が多ければ再手術</li>
+<li><strong>皮下の液だまり</strong>：材料によって起こりやすいものがある</li>
+<li><strong>てんかん発作</strong></li>
+<li><strong>感染</strong>：傷の赤み・腫れ・膿・発熱</li>
+<li><strong>水頭症</strong>の顕在化：骨を戻して頭の中の環境が変わることで目立つことがある</li>
+<li>全身麻酔の副作用：吐き気、のどの痛み、高齢者ではせん妄（一時的な混乱）</li>
+</ul>
+<p><strong>退院後・晩期</strong></p>
+<ul>
+<li><strong>遅れて起こる感染・露出</strong>：日本の全国調査（頭蓋の人工物の合併症）で、詳しく調べた449例の主な内容は感染（63%）と人工物の露出（46%）。手術から何年もたって起きる例もあった。感染すると骨・人工骨を取り出し、治ってから再び形成することになる</li>
+<li><strong>骨の吸収</strong>：自家骨が少しずつ溶けて薄くなったり形が崩れたりする。子どもや外傷例で問題になりやすい。進めば人工骨で作り直す</li>
+<li><strong>見た目</strong>：こめかみのへこみ（側頭筋がやせる）、左右差が残ることがある</li>
+</ul>
+<p><strong>医師の説明でよくある言い方</strong></p>
+<ul>
+<li>「骨を戻す手術そのものは、脳を直接触る手術ではありません。ただし感染などで、骨をもう一度外さないといけなくなることがあります」</li>
+<li>「ご自分の骨を使うか、人工の骨を使うか、それぞれ長所と短所があります」</li>
+<li>「骨が戻ると保護帽が要らなくなり、リハビリが進めやすくなることが期待できます」</li>
+</ul>
+<p><strong>看護の観察ポイント</strong></p>
+<ul>
+<li>意識レベル・麻痺・言葉・瞳孔（術後出血・けいれんの早期発見）</li>
+<li>傷：出血、腫れ、皮膚の色、浸出液。皮弁の血流（皮膚が黒ずまないか）</li>
+<li>ドレーンの量と色、急な増加</li>
+<li>発熱・頭痛・吐き気</li>
+<li>けいれん発作、抗てんかん薬の内服</li>
+<li>自家骨をおなかから取り出した場合は、おなかの傷も観察</li>
+<li>退院指導：傷を触らない・かかない、感染の兆候（赤み・腫れ・膿）が出たら連絡</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q. 外した骨は、その間どこにあるの？</strong>
+A. 多くは病院の冷凍庫で凍結保存するか、患者さん自身のおなかの皮下に埋めて「預けて」おきます。凍結した骨は生きた細胞ではなくなるので、戻したあとに周りの骨とつながりながら、一部が溶けて薄くなる（骨吸収）ことがあります。</p>
+<p><strong>Q. 骨がない間、脳はむき出しなの？</strong>
+A. むき出しではありません。脳は硬膜と、その上の筋肉・皮膚に覆われています。ただ骨という「かぶと」がないので、ぶつけると直接脳に力が伝わります。だから保護帽をかぶります。</p>
+<p><strong>Q. 人工骨はずっともつの？金属探知機や MRI は大丈夫？</strong>
+A. 人工骨は体の中で溶けない材料で作られています。固定に使うチタンのプレートは小さく、MRIは一般に受けられるとされますが、材料ごとに条件があるため、検査のときは「頭の骨の手術を受けた」と伝えます。空港の金属探知機に反応するかは材料と量によります。</p>
+<p><strong>Q. 骨を戻すと、意識や体の動きもよくなるの？</strong>
+A. よくなる人がいます。骨がないことで脳への圧や血流の変化が起き、症状が出ている場合（シンキングフラップ症候群）は、形成術後に改善することがあります。ただし、元の脳の損傷そのものが治るわけではありません。</p>
+<p><strong>Q. 骨は戻したらくっつくの？</strong>
+A. 自家骨は周りの骨と少しずつつながっていきます。人工骨はプレートやねじで固定し、材料によっては骨が入り込んでなじむものもあります。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：手術の目的（頭の保護・形・症状の改善）、時期の考え方、材料の選択肢（自家骨／人工骨）と長所・短所、合併症（感染・血腫・けいれん・水頭症・骨吸収）と再手術の可能性、しない場合の経過。意識障害が残る患者が多いため、家族への説明・同意が中心になることが多い</li>
+<li><strong>看護師</strong>：入院から退院までの流れ、術前の準備（剃毛の範囲、絶飲食）、術後の管と安静、けいれんや感染の症状を伝えること、退院後の傷のケア。家族の不安の確認</li>
+<li><strong>診療放射線技師</strong>：人工骨を作るための頭部CT（薄い間隔で撮る）、術後のCT。人工物のMRI条件の確認</li>
+<li><strong>医事課</strong>：高額療養費制度（限度額適用認定証／マイナ保険証での手続き）、人工骨などの材料の扱い、リハビリ病院からの一時転院（転院元・転院先との調整）、身体障害者手帳や介護保険などの相談窓口（医療ソーシャルワーカー）への案内</li>
+</ul>
+<h2>診療報酬（令和8年）</h2>
+<p>令和8年版の点数表（今日の臨床サポート「令和8年版」、レセプト算定ナビ「2026」）で確認。</p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K180「1」</td>
+<td>頭蓋骨形成手術 頭蓋骨のみのもの</td>
+<td>17,530点</td>
+</tr>
+<tr>
+<td>K180「2」</td>
+<td>頭蓋骨形成手術 硬膜形成を伴うもの</td>
+<td>23,660点</td>
+</tr>
+<tr>
+<td>K180「3」</td>
+<td>頭蓋骨形成手術 骨移動を伴うもの</td>
+<td>56,508点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>「3」は<strong>先天奇形に対して行った場合に限り</strong>算定（頭蓋骨縫合早期癒合症などの、子どもの頭の形の手術）。外減圧後の頭蓋形成は「1」か「2」が対象になる</li>
+<li>骨（人工骨）を戻すだけなら「1」、硬膜の修復・形成を伴えば「2」の算定が論点になる。どちらで算定するかは手術記録と施設の医事・審査の扱いで確認する</li>
+<li>人工骨・固定具などの材料は特定保険医療材料として別に算定されるものがある（品目ごとに要確認）</li>
+<li>区分番号の注意：「K180」の枝番（「1」「2」「3」）と、似た番号の別の区分を取り違えない</li>
+</ul>
+<h2>現場で使われる言葉</h2>
+<ul>
+<li><strong>クラニオプラスティ</strong>（cranioplasty）：頭蓋形成術</li>
+<li><strong>外減圧</strong>（そとげんあつ）／<strong>DC</strong>（ディーシー：decompressive craniectomy）：減圧開頭術</li>
+<li><strong>骨弁</strong>（こつべん）／<strong>ボーンフラップ</strong>：外した骨の板</li>
+<li><strong>自家骨</strong>（じかこつ）：自分の骨</li>
+<li><strong>人工骨</strong>（じんこうこつ）：人工の材料で作った骨</li>
+<li><strong>HA</strong>（エイチエー）：ハイドロキシアパタイト</li>
+<li><strong>PEEK</strong>（ピーク）：ポリエーテルエーテルケトン。硬い樹脂</li>
+<li><strong>PMMA</strong>（ピーエムエムエー）：骨セメント（アクリル樹脂）</li>
+<li><strong>チタンメッシュ</strong>：チタンの網</li>
+<li><strong>凍結保存骨</strong>（とうけつほぞんこつ）／<strong>冷凍骨</strong></li>
+<li><strong>皮弁</strong>（ひべん）：めくった皮膚と筋肉のかたまり</li>
+<li><strong>シンキングフラップ症候群</strong>（sinking skin flap syndrome）／<strong>トレフィン症候群</strong>（syndrome of the trephined）</li>
+<li><strong>骨吸収</strong>（こつきゅうしゅう）：骨が溶けて減ること</li>
+<li><strong>保護帽</strong>（ほごぼう）：骨のない期間にかぶるヘルメット</li>
+<li><strong>吊り上げ</strong>（つりあげ）：硬膜を骨につり上げて、血がたまるすき間をなくす操作</li>
+</ul>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li><strong>第19回とセットで描く</strong>：「外す → 待つ → 戻す」の3幕構成にすると、なぜ骨を外したのか、なぜすぐ戻さないのかが自然に伝わる</li>
+<li><strong>骨の保管場所は視聴者の驚きポイント</strong>：「おなかに骨を預ける」は興味を引くが、面白がる演出は避け、目的（無菌で保存するため）を添える</li>
+<li><strong>へこんだ頭の映像は配慮が必要</strong>：実際の患者の頭部は強い印象を与える。模式図（図2）やイラストで示し、実写なら本人・家族の同意と顔の扱いに注意</li>
+<li><strong>「戻せば元どおり」にしない</strong>：頭の形と保護は戻るが、脳の損傷そのものは治らない。改善する人もいるが個人差が大きい</li>
+<li><strong>人工骨の商品名・企業ロゴは出さない</strong>のが無難</li>
+<li><strong>保護帽の生活</strong>：骨がない期間の患者・家族の生活（ヘルメット、転倒予防、リハビリ）は、当事者目線の企画になりやすい</li>
+<li>手術は「脳を触らない手術」と言われがちだが、感染・血腫・再手術の可能性は小さくない。合併症の説明とセットで</li>
+</ul>
+<h2>参考動画</h2>
+<ul>
+<li><a href="https://hopkinsmedicine.org/video/johns-hopkins-multidisciplinary-adult-cranioplasty-center--qa" target="_blank" rel="noopener">Johns Hopkins Multidisciplinary Adult Cranioplasty Center Q&amp;A（ジョンズ・ホプキンス病院、英語）</a>：脳神経外科医と形成外科医が、頭蓋形成術と側頭部のへこみの改善について話す動画ページ</li>
+</ul>
+<p>日本語で、信頼できる発信元（学会・大学病院など）による頭蓋形成術の解説動画は、今回の検索では見つかりませんでした。</p>
+<h2>確認クイズ</h2>
+<ol>
+<li>骨を外していた期間に、皮膚が大気に押されてへこみ、頭痛・めまい・意欲や運動機能の低下などが出る状態を何と呼ぶ？</li>
+<li>外減圧で外した自分の骨を保存する代表的な方法を2つ挙げてください。</li>
+<li>K180 頭蓋骨形成手術の「3 骨移動を伴うもの」は、どんな場合に限って算定できる？</li>
+</ol>
+<p>答え：① シンキングフラップ症候群（陥没皮弁症候群、トレフィン症候群）　② 病院の冷凍庫での凍結保存／患者のおなかの皮下に埋めて保存　③ 先天奇形に対して行った場合（外減圧後の頭蓋形成は「1」17,530点か「2」23,660点）</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://clinicalsup.jp/jpoc/shinryou.aspx?file=ika_2_10_1_3_1/k180.html" target="_blank" rel="noopener">K180 頭蓋骨形成手術（今日の臨床サポート、令和8年版）</a></li>
+<li><a href="https://recenavi.net/shinryohoshu/K/K180.html" target="_blank" rel="noopener">K180 頭蓋骨形成手術（レセプト算定ナビ、e-診療報酬点数表2026）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8592959" target="_blank" rel="noopener">Complications of cranioplasty in relationship to traumatic brain injury: a systematic review and meta-analysis（Neurosurg Rev, 2021）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12194293/" target="_blank" rel="noopener">Comparison of Complications in Early and Late Cranioplasty Following Decompressive Craniectomy Due to Traumatic Brain Injury: Systematic Review and Meta-Analysis（J Clin Med, 2025）</a></li>
+<li><a href="https://www.jstage.jst.go.jp/article/prm/7/0/7_20220008/_html/-char/ja" target="_blank" rel="noopener">Characteristics of Patients with Trephine Syndrome: A Retrospective Study（Progress in Rehabilitation Medicine, 2022）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7358783" target="_blank" rel="noopener">Japanese National Questionnaire Survey in 2018 on Complications Related to Cranial Implants in Neurosurgery（Neurol Med Chir, 2020）</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12110232" target="_blank" rel="noopener">A Randomized Controlled Trial Comparing Subcutaneous Preservation of Bone Flaps with Cryogenic Preservation of Bone Flaps for Cranioplasty in Cases of Traumatic Brain Injury（Brain Sciences, 2025）</a></li>
+<li><a href="https://webview.isho.jp/journal/detail/abs/10.11477/mf.1436902165" target="_blank" rel="noopener">冷凍保存した自家骨片を用いた頭蓋形成術—術後感染率についての検討（脳神経外科, 2002）</a></li>
+<li><a href="https://dept.dokkyomed.ac.jp/dep-k/shien/offer/files/24028.pdf" target="_blank" rel="noopener">外減圧後の頭蓋形成術における合併症の検討（獨協医科大学埼玉医療センター 研究の情報公開）</a></li>
+<li><a href="https://my.clevelandclinic.org/health/treatments/24924-cranioplasty" target="_blank" rel="noopener">Cranioplasty（Cleveland Clinic）</a></li>
+<li><a href="https://www.mayoclinic.org/tests-procedures/cranioplasty/about/pac-20606097" target="_blank" rel="noopener">Cranioplasty（Mayo Clinic）</a></li>
+<li><a href="https://thewaltoncentre.nhs.uk/patient-leaflets/cranioplasty/626113" target="_blank" rel="noopener">Cranioplasty patient leaflet（The Walton Centre NHS Foundation Trust）</a></li>
+</ul></article><div class="pager"><a href="19-decompressive-craniectomy.html">← 第19回 外減圧</a><a class="next" href="21-vpshunt.html">第21回 VPシャント →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>

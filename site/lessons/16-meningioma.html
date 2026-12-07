@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第16回 髄膜腫摘出術｜医療知識 学習ロードマップ</title>
+<style>
+:root{--ink:#1f2328;--sub:#5d6670;--line:#e3e6ea;--bg:#ffffff;--soft:#f6f7f9;--accent:#2f5d9e;--warn:#9a3b2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:16px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:10px 16px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px}
+details.nav{margin-left:auto}
+details.nav summary{cursor:pointer;list-style:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+details.nav summary::-webkit-details-marker{display:none}
+details.nav[open] .menu{display:block}
+.menu{display:none;position:absolute;right:16px;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.08);padding:8px;max-height:70vh;overflow:auto;width:min(320px,90vw)}
+.menu a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.menu a:hover,.menu a.cur{background:var(--soft)}
+.menu .grp{font-size:12px;color:var(--sub);padding:8px 10px 2px}
+main{max-width:860px;margin:0 auto;padding:20px 16px 64px}
+h1{font-size:26px;line-height:1.4;margin:8px 0 4px}
+h2{font-size:21px;margin:36px 0 10px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:22px 0 6px}
+p,li{font-size:16px}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);white-space:nowrap}
+blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px solid var(--accent);border-radius:6px;color:var(--sub)}
+.meta{color:var(--sub);font-size:13px;margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-size:14px}
+.pager a{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink)}
+.pager a.next{text-align:right}
+#qa{margin-top:40px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+#qa h2{border:0;margin:0 0 4px;padding:0;font-size:19px}
+.qa-lead{color:var(--sub);font-size:13px;margin:0 0 10px}
+.qa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.qa-chip{font:inherit;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.qa-log{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qa-msg{padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.7;max-width:100%}
+.qa-msg p{margin:0 0 6px;font-size:15px}.qa-msg p:last-child{margin:0}
+.qa-msg ul{margin:4px 0 6px;padding-left:20px}.qa-msg li{font-size:15px}
+.qa-user{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.qa-bot{align-self:flex-start;background:#fff;border:1px solid var(--line)}
+.qa-note{color:var(--sub);font-size:12px}
+#qa textarea{width:100%;min-height:72px;font:inherit;font-size:16px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}
+.qa-row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.qa-send{font:inherit;padding:8px 18px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}
+.qa-send:disabled{opacity:.5}
+.qa-stop,.qa-clear{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.qa-status{color:var(--sub);font-size:13px}
+.qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+</style></head>
+<body>
+<header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
+<details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="cur">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a></div></details></div></header>
+<main><div class="meta">配信日：2026-11-30　分野：脳神経外科</div><article><h1>第16回 髄膜腫摘出術</h1>
+<p>読み方：ずいまくしゅ てきしゅつじゅつ</p>
+<blockquote>
+<p>配信日：2026-11-30 ／ <a href="https://claude.ai/code/session_01Tv91JEdEnyDqnm3B6mpW2h" target="_blank" rel="noopener">このレッスンのチャット</a></p>
+</blockquote>
+<h2>ひとことで言うと</h2>
+<p>脳を包む膜（髄膜）から生える、多くは良性の腫瘍を、頭を開けて取り除く手術です。脳の「中」ではなく「外」から脳を押す腫瘍なので、付け根（硬膜）ごと取り切れれば治癒が期待できます。前回のグリオーマ（脳の中にしみ込む腫瘍）と対照的な回です。</p>
+<h2>どんな時に必要になるか</h2>
+<p><strong>病気の成り立ち</strong></p>
+<ul>
+<li>髄膜腫は最も多い原発性脳腫瘍（脳から生まれる腫瘍）。約9割は良性で、ゆっくり大きくなる</li>
+<li>40〜60歳代の女性に多く、女性ホルモンとの関係が考えられている。頭への放射線治療の既往も原因になりうる</li>
+<li>くも膜の細胞から生じ、硬膜にくっついて育つ。血液は主に硬膜の血管（中硬膜動脈など＝外頸動脈の枝）からもらう</li>
+<li>症状は場所しだい：手足の麻痺、言葉の障害、けいれん、視力・視野の障害、頭痛など。小さいうちは無症状のことも多い</li>
+<li>脳ドックや別の検査で偶然見つかる「無症候性髄膜腫」が増えている</li>
+</ul>
+<p><strong>手術を決める基準（目安）</strong></p>
+<ul>
+<li>症状がある → 優先的に手術を検討（多くの施設の方針）</li>
+<li>症状がなくても：経過観察で大きくなっている、周りの脳にむくみ（浮腫）がある、大きい、視神経の近くなどすぐ症状が出そうな場所 → 治療を検討</li>
+<li>小さく症状がない → すぐ手術はせず、定期的にMRIで経過観察</li>
+<li>3cmを超えると定位放射線治療（ガンマナイフ等）の対象から外れやすく、手術寄りになる、という考え方を示す医師もいる</li>
+</ul>
+<p><strong>緊急度とタイミング</strong></p>
+<ul>
+<li>ほとんどが<strong>予定手術</strong>。検査と術前塞栓を済ませてから日程を組む</li>
+<li>まれに、大きな腫瘍で意識が悪くなる・けいれんが止まらない場合は準緊急で行う</li>
+</ul>
+<p><strong>手術しない場合の経過</strong></p>
+<ul>
+<li>小さな無症候性のものは、大きくならないまま一生を終える人も多い。高齢者では増大が止まる例も少なくない</li>
+<li>大きくなると脳を圧迫して症状が進み、場所によっては命にかかわる</li>
+</ul>
+<p><strong>手術以外の選択肢</strong></p>
+<ul>
+<li>経過観察（MRIで定期チェック）</li>
+<li>定位放射線治療：比較的小さい腫瘍、高齢者、手術で取りにくい場所、取り残した部分に</li>
+<li>薬で髄膜腫そのものを小さくする治療は一般的でない（けいれんには抗てんかん薬、むくみにはステロイドを使う）</li>
+</ul>
+<p><strong>患者が手術に至るまでの典型的な流れ</strong></p>
+<ol>
+<li>頭痛・けいれん・物忘れ・視力低下などで受診、または脳ドックで偶然発見</li>
+<li>CT・造影MRIで「硬膜に接した境界のはっきりした腫瘍」と判明</li>
+<li>無症状なら数か月〜1年ごとにMRIで経過観察</li>
+<li>症状あり・増大ありで手術を勧められる</li>
+<li>入院 → 血管造影（必要なら術前塞栓）→ 手術</li>
+</ol>
+<p><a href="../figures/16/fig1_anatomy.png" target="_blank"><img alt="図1 髄膜腫はどこにできるか" src="../figures/16/fig1_anatomy.png" /></a></p>
+<h2>関係する解剖</h2>
+<ul>
+<li><strong>髄膜</strong>：脳を包む3枚の膜。外から硬膜（こうまく）・くも膜・軟膜</li>
+<li><strong>硬膜</strong>：腫瘍の付け根。MRIで付け根の硬膜が尾のように厚く写る「dural tail（デュラルテイル）」が特徴</li>
+<li><strong>静脈洞</strong>：硬膜の中を走る太い静脈（上矢状静脈洞など）。傍矢状洞・大脳鎌の髄膜腫では、これを傷つけないことが重要</li>
+<li><strong>頭蓋底</strong>：脳の底。視神経・内頸動脈・脳神経が集まり、ここの髄膜腫（蝶形骨縁、鞍結節、嗅窩部、錐体斜台部、小脳橋角部など）は難易度が高い</li>
+<li><strong>できやすい場所</strong>：円蓋部（頭のてっぺん側の表面）、傍矢状洞・大脳鎌、蝶形骨縁、嗅窩部、鞍結節、テント、小脳橋角部など。名前は「付け根の場所」で呼ぶ</li>
+</ul>
+<h2>麻酔の種類と体位</h2>
+<ul>
+<li><strong>全身麻酔</strong></li>
+<li>頭は3点（または4点）のピンで頭蓋固定装置に固定。顕微鏡の細かい操作中に頭が動かないようにするため</li>
+<li>体位は腫瘍の場所で変わる：前頭・側頭なら仰向け（頭を横に向ける）、後頭部や小脳橋角部なら横向き（側臥位・パークベンチ位）やうつ伏せ</li>
+<li>運動・視覚・顔面神経・聴力などの<strong>術中神経モニタリング</strong>、<strong>ナビゲーション</strong>を併用することが多い</li>
+</ul>
+<h2>手術の流れ</h2>
+<p><a href="../figures/16/fig2_steps.png" target="_blank"><img alt="図2 髄膜腫摘出術の流れ" src="../figures/16/fig2_steps.png" /></a></p>
+<ol>
+<li><strong>術前塞栓（必要な場合、手術の1〜3日前）</strong>：カテーテルで腫瘍に入る血管を細かい粒子で詰め、手術中の出血を減らす</li>
+<li><strong>麻酔・固定・準備</strong>：ナビの位置合わせ、モニタリング電極の装着、皮膚切開線のマーキング</li>
+<li><strong>開頭</strong>：皮膚を切り、頭蓋骨を一時的に外す。硬膜を開ける</li>
+<li><strong>付け根で血流を断つ</strong>：硬膜側から栄養血管を焼いて止める（出血を減らす最重要ステップ）</li>
+<li><strong>中をくり抜く（内減圧）</strong>：超音波吸引装置（CUSA）などで腫瘍の中身を減らし、小さくしてから</li>
+<li><strong>周りからはがす</strong>：脳・血管・神経との境目（くも膜の層）を保って少しずつ剥離</li>
+<li><strong>付け根の処理</strong>：付着した硬膜を切除または焼灼。骨に入り込んでいれば骨も削る</li>
+<li><strong>閉頭</strong>：硬膜を縫う、足りなければ人工硬膜や筋膜で補う。骨をチタンや吸収性のプレートで戻し、皮膚を縫う</li>
+<li>必要に応じて皮下ドレーンを入れる</li>
+</ol>
+<p><strong>どこまで取れたか＝シンプソン分類</strong></p>
+<p><a href="../figures/16/fig3_simpson.png" target="_blank"><img alt="図3 シンプソン分類" src="../figures/16/fig3_simpson.png" /></a></p>
+<ul>
+<li>I：腫瘍＋付け根の硬膜＋異常な骨まで切除</li>
+<li>II：腫瘍全摘＋付け根の硬膜を焼灼</li>
+<li>III：腫瘍全摘、付け根は処理できず</li>
+<li>IV：部分摘出</li>
+<li>V：減圧・生検のみ</li>
+</ul>
+<p>神経や血管に強くくっついている場合は、無理をせず一部を残し（IV）、残りは経過観察や放射線治療で対応することがあります。</p>
+<p><strong>頭蓋底の一部の腫瘍</strong>（鞍結節・嗅窩部など）では、鼻から内視鏡で取る方法（経鼻内視鏡手術）が選ばれることもあります（第17回の下垂体手術と同じ通り道）。</p>
+<h2>所要時間・入院期間の目安</h2>
+<ul>
+<li>手術時間：円蓋部の小さなものなら数時間、頭蓋底の大きなものは半日以上かかることもある（場所と大きさで大きく変わる）</li>
+<li>入院期間：おおよそ2〜3週間。リハビリが必要なら延びる</li>
+</ul>
+<h2>術後の入院生活</h2>
+<ul>
+<li><strong>手術当日</strong>：ICUまたは脳外科の重症病床で、意識・手足の動き・瞳孔を頻回にチェック。術後CTで出血がないか確認</li>
+<li><strong>管</strong>：点滴、尿道カテーテル、皮下ドレーン（入れた場合は通常1〜2日で抜く）、動脈ライン</li>
+<li><strong>翌日〜</strong>：経過がよければ翌日から食事・歩行を始めることも可能。尿の管を抜いてトイレ歩行へ</li>
+<li><strong>薬</strong>：けいれんを起こした人には抗てんかん薬。むくみが強い場合はステロイド</li>
+<li><strong>リハビリ</strong>：麻痺・言語障害・ふらつきがあれば早期から理学・作業・言語療法</li>
+<li><strong>抜糸</strong>：おおむね1〜2週間前後（施設差あり）</li>
+<li><strong>退院の目安</strong>：歩けて身の回りのことができ、傷に問題がない。術後MRIで摘出度を確認し、病理結果（WHOグレード）を説明されてから退院することが多い</li>
+</ul>
+<h2>合併症と副作用</h2>
+<p><strong>術中</strong></p>
+<ul>
+<li>出血（腫瘍は血流が豊富。術前塞栓で減らす）</li>
+<li>静脈洞や周囲の動脈・脳神経の損傷 → 麻痺・言語障害・視力障害・顔面神経麻痺・聴力低下など（場所による）</li>
+<li>空気塞栓（座位や静脈洞付近の手術で注意）</li>
+</ul>
+<p><strong>術後早期</strong></p>
+<ul>
+<li>術後出血（手術部位の血腫）、脳のむくみの悪化</li>
+<li>けいれん：テント上の髄膜腫のまとめ（39研究）では、術前にけいれんがなかった人の12.3%に術後新たなけいれんが見られた。予防的な抗てんかん薬の有無で差はなかった</li>
+<li>髄液漏（傷や鼻から髄液がもれる）・髄膜炎：特に頭蓋底。前頭蓋底の2種類の髄膜腫を比べたメタ解析では、髄液漏が経鼻内視鏡で約19〜25%、開頭で約6〜11%と報告</li>
+<li>創部感染：術後3〜4日ごろの発熱・頭痛・腫れで気づかれることが多く、1週間たってこれらがなければ一段落とされる</li>
+<li>一時的な神経症状の悪化（むくみによるもの）、深部静脈血栓・肺塞栓</li>
+</ul>
+<p><strong>退院後</strong></p>
+<ul>
+<li><strong>再発</strong>：良性髄膜腫を硬膜・骨ごと完全に取れれば10年後の再発は数％、取り切れなかった場合は約半数が10年以内に再発するとされる（慶應病院の解説）。WHOグレード2・3は再発しやすい</li>
+<li>けいれんの持続：術前にけいれんがあった人の約7割（69.3%）は術後に発作が止まったが、約3割は続いた</li>
+<li>骨弁の感染などで骨を外す手術、その後の頭蓋形成（第20回）が必要になることがある（まれ）</li>
+</ul>
+<p><strong>麻酔・薬の副作用</strong></p>
+<ul>
+<li>全身麻酔：吐き気、喉の痛み、まれにアレルギー</li>
+<li>抗てんかん薬：眠気・ふらつき・発疹。車の運転に関わる</li>
+<li>ステロイド：血糖上昇、不眠、胃潰瘍</li>
+</ul>
+<p><strong>医師の説明の仕方</strong></p>
+<ul>
+<li>「良性のことが多いが、取ってみないと最終診断（グレード）は分からない」</li>
+<li>「全部取るのが理想だが、神経や血管にくっついている部分は機能を守るため残すことがある」</li>
+<li>「残った場合は経過観察か放射線治療。何年も定期的なMRIが必要」</li>
+</ul>
+<p><strong>看護の観察ポイント</strong></p>
+<ul>
+<li>意識レベル・瞳孔・手足の麻痺・言葉の変化（術後出血や浮腫のサイン）</li>
+<li>けいれんの有無と様子</li>
+<li>傷からの浸出液、鼻からの透明な液（髄液漏）</li>
+<li>頭蓋底の手術では視力・視野、顔の動き、飲み込み、聞こえ</li>
+<li>発熱・頭痛・項部硬直（髄膜炎）、ナトリウム値</li>
+</ul>
+<h2>素朴な疑問Q&amp;A</h2>
+<p><strong>Q1. 良性なら取らなくてもいいのでは？</strong>
+A. 小さく症状がなければ、実際に経過観察が多い選択肢です。ただ「良性」は顔つきの話で、頭蓋骨という閉じた箱の中では大きくなれば脳を押して症状を出します。場所と大きさ、増え方で判断します。</p>
+<p><strong>Q2. 取った頭蓋骨はどうなるの？</strong>
+A. 手術の最後に元の位置に戻し、小さな金属（チタン）や体に吸収される素材のプレートとネジで固定します。腫瘍が骨に入り込んでいた部分は削ったり、人工骨で置き換えたりします。</p>
+<p><strong>Q3. 女性ホルモンが関係するって本当？</strong>
+A. 中高年女性に多く、女性ホルモンの関与が考えられていますが、原因ははっきりしていません。「ホルモン剤を使えば必ずできる」といった単純な話ではありません。</p>
+<p><strong>Q4. 手術前に血管を詰めるのはなぜ？</strong>
+A. 髄膜腫は血の巡りがよい腫瘍なので、栄養する血管をあらかじめ細かい粒子で詰めて「兵糧攻め」にしておくと、手術中の出血が減り安全性が上がります。全員に行うわけではありません。</p>
+<p><strong>Q5. 髪は全部剃るの？</strong>
+A. 最近は切開線の周りだけ剃る、またはほとんど剃らない施設も多いです。施設や切開の場所で異なります。</p>
+<h2>説明と同意のポイント</h2>
+<ul>
+<li><strong>医師</strong>：診断（推定）、治療の選択肢（経過観察・手術・放射線）とそれぞれの利点と欠点、手術の方法、目標とする摘出度と「残す可能性」、合併症（場所ごとの神経症状、けいれん、髄液漏、感染、出血）、病理結果によっては追加治療が必要になること、術前塞栓を行う場合はその説明と同意も別に</li>
+<li><strong>看護師</strong>：入院から退院までの流れ、術後の管と安静度、けいれんや症状変化に気づいたらすぐ知らせること、剃毛・洗髪の時期、退院後の生活（運転制限など）</li>
+<li><strong>技師</strong>：MRI（造影剤アレルギー・腎機能・体内金属）、血管造影・塞栓（放射線・造影剤）、術中モニタリングの電極</li>
+<li><strong>医事課</strong>：高額療養費制度・限度額適用認定証、手術と塞栓術で別々に点数がつくこと、入院期間の目安と費用感、診断書（生命保険・休職）</li>
+</ul>
+<h2>診療報酬</h2>
+<p>令和8年度改定の点数表（厚生労働省告示第69号、レセプト算定ナビ2026年版）で確認しました。</p>
+<table>
+<thead>
+<tr>
+<th>区分番号</th>
+<th>名称</th>
+<th>点数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K169「1」</td>
+<td>頭蓋内腫瘍摘出術　松果体部腫瘍</td>
+<td>158,100点</td>
+</tr>
+<tr>
+<td><strong>K169「2」</strong></td>
+<td><strong>頭蓋内腫瘍摘出術　その他のもの</strong>（開頭の髄膜腫は通常ここ）</td>
+<td><strong>132,130点</strong></td>
+</tr>
+<tr>
+<td>K169 注3</td>
+<td>術中MRI撮影加算（「2」の場合、同一手術室で撮影）</td>
+<td>＋3,990点</td>
+</tr>
+<tr>
+<td>K169 注1</td>
+<td>脳腫瘍覚醒下マッピング加算（主にグリオーマ）</td>
+<td>＋4,500点</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>K169の「2」（枝番）と、K169-2（内視鏡下脳腫瘍生検術 80,000点）、K169-3（内視鏡下脳腫瘍摘出術 100,000点）は<strong>別の区分</strong>です</li>
+<li>経鼻内視鏡で取る頭蓋底の髄膜腫は K171-2「2」内視鏡下経鼻的腫瘍摘出術（頭蓋底脳腫瘍（下垂体腫瘍を除く。））126,120点（厚労省の法令データベースで確認した値。令和8年版かどうかは未確認のため、最新版は要確認）</li>
+<li>術前塞栓術は別の区分で算定しますが、区分番号は今回確認できていません（要確認）</li>
+<li>注1の覚醒下マッピング加算を算定する場合、K930 脊髄誘発電位測定等加算は算定できない（通知）</li>
+</ul>
+<h2>現場で使われる言葉・略語</h2>
+<ul>
+<li><strong>メニンジオーマ（meningioma）</strong>：髄膜腫</li>
+<li><strong>シンプソン（Simpson grade）</strong>：摘出度の分類。「シンプソン2で取れた」など</li>
+<li><strong>GTR／STR（ジーティーアール／エスティーアール）</strong>：全摘出／亜全摘出</li>
+<li><strong>デュラルテイル（dural tail）</strong>：付け根の硬膜が尾のように写るMRI所見</li>
+<li><strong>フィーダー（feeder）</strong>：栄養血管</li>
+<li><strong>術前塞栓（じゅつぜんそくせん）</strong>：手術前に栄養血管を詰めること</li>
+<li><strong>内減圧（ないげんあつ）</strong>：腫瘍の中身をくり抜いて小さくすること</li>
+<li><strong>キューサ（CUSA）</strong>：超音波で組織を砕いて吸う装置</li>
+<li><strong>ナビ</strong>：ニューロナビゲーション。術中に位置を示すシステム</li>
+<li><strong>MEP（エムイーピー）</strong>：運動誘発電位。運動機能のモニタリング</li>
+<li><strong>SSS（エスエスエス）</strong>：上矢状静脈洞</li>
+<li><strong>パラサジ</strong>：傍矢状洞髄膜腫（parasagittal）の略称</li>
+<li><strong>WHOグレード（ダブリューエイチオー）</strong>：病理で決まる悪性度。1が良性</li>
+</ul>
+<h2>動画制作で役立つ視点</h2>
+<ul>
+<li><strong>「脳の外の腫瘍」と「脳の中の腫瘍」の対比</strong>は、前回のグリオーマと並べると一気に分かりやすくなる。境界がはっきり→取り切れれば治る、という筋</li>
+<li>「良性＝放っておいてよい」ではない、「見つかった＝すぐ手術」でもない。<strong>経過観察という選択肢</strong>を丁寧に描くと誤解を減らせる</li>
+<li>脳ドックで偶然見つかった人の不安に寄り添う企画（何を基準に決めるのか、何年MRIを撮るのか）は需要が高い</li>
+<li>術中映像は出血を伴うため、模式図・アニメーションでの説明が向く。「付け根で血流を断つ → 中をくり抜く → はがす」の3段は図解しやすい</li>
+<li>数字は「どの集団の・何年後の」数字かを必ず添える（再発率・けいれん率は報告ごとに幅がある）</li>
+</ul>
+<h2>参考動画</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=Quf_N_S7HKU" target="_blank" rel="noopener">良性脳腫瘍・脳血管障害の治療（東京大学医学部附属病院 脳神経外科の説明動画）</a></li>
+<li><a href="https://www.youtube.com/watch?v=tZWDlZUZpuY" target="_blank" rel="noopener">髄膜腫　中冨浩文（東京大学医学部附属病院 脳神経外科）｜もっと知ってほしい希少がん・小児がんのこと（2014年収録）</a></li>
+<li>手術映像（実際の術野が映ります）：<a href="https://youtu.be/4KhpqmwrmxM" target="_blank" rel="noopener">小脳橋角部髄膜腫の手術 神経、血管温存</a>（脳神経外科手術の解説サイト掲載）</li>
+</ul>
+<h2>確認クイズ</h2>
+<p><strong>Q1.</strong> 髄膜腫が主に血液を受け取っているのはどこの血管？
+　A. 脳の表面の静脈　B. 硬膜の動脈（中硬膜動脈など）　C. 脊髄の動脈</p>
+<p><strong>Q2.</strong> シンプソン分類「II」はどんな状態？
+　A. 腫瘍全摘＋付け根の硬膜を焼いて処理　B. 部分摘出　C. 生検のみ</p>
+<p><strong>Q3.</strong> 開頭で取る髄膜腫の手術料として通常使う区分は？
+　A. K169-2　B. K169「2」　C. K169-3</p>
+<p>（答えはこのページの最後）</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.med.kindai.ac.jp/nouge/medical/diseases/tumor_dis02/" target="_blank" rel="noopener">髄膜腫｜近畿大学医学部 脳神経外科</a></li>
+<li><a href="https://www.neurosurgery.med.keio.ac.jp/disease/tumor/01.html" target="_blank" rel="noopener">髄膜腫｜慶應義塾大学病院脳神経外科教室</a></li>
+<li><a href="https://www.tmd.ac.jp/med/nsrg/forPatients/taishou07.html" target="_blank" rel="noopener">髄膜腫｜東京医科歯科大学 脳神経機能外科</a></li>
+<li><a href="https://seibu.marianna-u.ac.jp/medical/cases/10522/" target="_blank" rel="noopener">髄膜腫｜聖マリアンナ医科大学 西部病院</a></li>
+<li><a href="https://medicalnote.jp/diseases/%E9%AB%84%E8%86%9C%E8%85%AB" target="_blank" rel="noopener">髄膜腫（疾患解説）｜メディカルノート</a></li>
+<li><a href="https://medicalnote.jp/contents/200721-005-VN" target="_blank" rel="noopener">良性脳腫瘍の手術（入院期間など）｜メディカルノート</a></li>
+<li><a href="https://medicalnote.jp/contents/180323-003-WE" target="_blank" rel="noopener">脳腫瘍の摘出術の方法と合併症｜メディカルノート</a></li>
+<li><a href="https://ganjoho.jp/public/qa_links/brochure/pdf/115.pdf" target="_blank" rel="noopener">脳腫瘍〈成人〉冊子｜国立がん研究センター がん情報サービス</a></li>
+<li><a href="https://www.dr-nemoto.com/%E6%B2%BB%E7%99%82%E3%82%92%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%AF%BE%E8%B1%A1%E7%96%BE%E6%82%A3/%E9%AB%84%E8%86%9C%E8%85%AB/" target="_blank" rel="noopener">髄膜腫 手術｜脳外科医 根本暁央</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4889504" target="_blank" rel="noopener">Englot DJ, et al. Seizures in supratentorial meningioma: a systematic review and meta-analysis. J Neurosurg 2016</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/29127655" target="_blank" rel="noopener">Endoscopic transsphenoidal vs microscopic transcranial surgery for tuberculum sellae and olfactory groove meningiomas: meta-analysis（Acta Neurochir 2018）</a></li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9031418/" target="_blank" rel="noopener">The Simpson Grading: Is It Still Valid?（PMC）</a></li>
+<li><a href="https://recenavi.net/2026/K/K169.html" target="_blank" rel="noopener">K169 頭蓋内腫瘍摘出術｜レセプト算定ナビ（2026年版、R8告示第69号）</a></li>
+<li><a href="https://shinryo-jiten.com/k/" target="_blank" rel="noopener">医科診療報酬点数表（令和8年度）区分一覧｜診療報酬事典</a></li>
+<li><a href="https://mhlw.go.jp/web/t_doc?amp=&amp;amp=&amp;dataId=84aa9729&amp;dataType=0&amp;pageNo=16" target="_blank" rel="noopener">診療報酬の算定方法（K171-2 ほか）｜厚生労働省 法令等データベース</a></li>
+</ul>
+<h2>クイズの答え</h2>
+<ul>
+<li>Q1：<strong>B</strong>（外頸動脈の枝である中硬膜動脈など、硬膜の血管）</li>
+<li>Q2：<strong>A</strong>（I は硬膜も切除、III は付け根を処理できない）</li>
+<li>Q3：<strong>B</strong>（K169の「2」その他のもの 132,130点。K169-2は生検、K169-3は内視鏡下摘出）</li>
+</ul></article><div class="pager"><a href="15-glioma.html">← 第15回 グリオーマと覚醒下手術</a><a class="next" href="17-pituitary.html">第17回 経鼻下垂体手術 →</a></div><section id="qa"><h2>この教材について質問する</h2>
+<p class="qa-lead">このページの内容をもとに Claude が答えます。医学的な判断は必ず専門家に確認してください。</p>
+<div class="qa-chips">
+<button class="qa-chip" type="button" data-q="この回の内容を3行でまとめて">3行でまとめて</button>
+<button class="qa-chip" type="button" data-q="中学生にもわかるように、たとえ話を使って説明して">もっとやさしく</button>
+<button class="qa-chip" type="button" data-q="この回の内容で、一般向け解説動画の冒頭30秒のナレーション案を書いて。誤解を招く表現は避けて">動画の台本案</button>
+<button class="qa-chip" type="button" data-q="この手技について医師や看護師に取材するとき、聞くとよい質問を5つ挙げて">取材で聞くこと</button>
+<button class="qa-chip" type="button" data-q="この回の内容から理解度を確かめる問題を3問出して。答えは最後にまとめて">問題を出して</button>
+</div>
+<div class="qa-log" aria-live="polite"></div>
+<form><textarea placeholder="例：ドレーンはいつ抜くの？　この用語の意味は？" aria-label="質問"></textarea>
+<div class="qa-row"><button class="qa-send" type="submit">送信</button><button class="qa-stop" type="button" hidden>停止</button><button class="qa-clear" type="button" hidden>履歴を消す</button><span class="qa-status"></span></div></form>
+</section></main>
+<a class="qa-fab" href="#qa">質問する</a>
+<script src="../qa.js"></script>
+<footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
+</body></html>
