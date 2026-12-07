@@ -52,11 +52,31 @@ blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px
 .qa-status{color:var(--sub);font-size:13px}
 .qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
 footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+.print-bar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.print-bar a,.print-bar button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent);text-decoration:none;cursor:pointer}
+.print-bar a.pdf-dl{background:var(--accent);color:#fff}
+.print-only{display:none}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+ header,#qa,.qa-fab,.pager,.print-bar,footer{display:none!important}
+ body{font-size:10.5pt;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ main{max-width:none;padding:0}
+ .print-only{display:block;color:var(--sub);font-size:8.5pt;border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:6px}
+ h1{font-size:18pt;margin:0 0 4px}
+ h2{font-size:13.5pt;margin:16pt 0 5pt;padding-top:6pt;break-after:avoid;page-break-after:avoid}
+ h3{font-size:11.5pt;margin:10pt 0 3pt;break-after:avoid;page-break-after:avoid}
+ p,li{font-size:10.5pt;orphans:3;widows:3}
+ img{display:block;max-height:125mm;width:auto;max-width:100%;margin:6pt auto;break-inside:avoid;page-break-inside:avoid}
+ article a{color:var(--ink);text-decoration:none}
+ table{display:table;font-size:9pt;break-inside:auto}
+ tr,blockquote,li{break-inside:avoid;page-break-inside:avoid}
+ th{white-space:normal}
+}
 </style></head>
 <body>
 <header><div class="bar"><a class="brand" href="../index.html">医療知識 学習ロードマップ</a>
 <details class="nav"><summary>目次</summary><div class="menu"><a href="../index.html" class="">トップ（ロードマップ・学習ログ）</a><a href="../basics.html" class="">総論：病院の全体像</a><div class="grp">レッスン</div><a href="../lessons/01-csdh.html" class="">第1回 慢性硬膜下血腫</a><a href="../lessons/02-ich.html" class="">第2回 開頭血腫除去術</a><a href="../lessons/sp1-sedation.html" class="">特別回 鎮静と改定</a><a href="../lessons/03-evd.html" class="">第3回 脳室ドレナージ</a><a href="../lessons/04-clipping.html" class="">第4回 動脈瘤クリッピング</a><a href="../lessons/05-coiling.html" class="">第5回 コイル塞栓術</a><a href="../lessons/06-thrombectomy.html" class="">第6回 血栓回収療法</a><a href="../lessons/07-cea.html" class="">第7回 頸動脈内膜剥離術</a><a href="../lessons/08-cas.html" class="">第8回 頸動脈ステント（CAS）</a><a href="../lessons/09-sta-mca.html" class="cur">第9回 STA-MCAバイパス</a><a href="../lessons/10-moyamoya.html" class="">第10回 もやもや病</a><a href="../lessons/11-avm.html" class="">第11回 AVM摘出術</a><a href="../lessons/12-mvd-tn.html" class="">第12回 MVD（三叉神経痛）</a><a href="../lessons/13-mvd-hfs.html" class="">第13回 MVD（顔面けいれん）</a><a href="../lessons/14-gammaknife.html" class="">第14回 ガンマナイフ</a><a href="../lessons/15-glioma.html" class="">第15回 グリオーマと覚醒下手術</a><a href="../lessons/16-meningioma.html" class="">第16回 髄膜腫摘出術</a><a href="../lessons/17-pituitary.html" class="">第17回 経鼻下垂体手術</a><a href="../lessons/18-vs.html" class="">第18回 聴神経腫瘍</a><a href="../lessons/19-decompressive-craniectomy.html" class="">第19回 外減圧</a><a href="../lessons/20-cranioplasty.html" class="">第20回 頭蓋形成術</a><a href="../lessons/21-vpshunt.html" class="">第21回 VPシャント</a><a href="../lessons/22-etv.html" class="">第22回 ETV</a><a href="../lessons/sp2-blocks.html" class="">特別回 麻酔＋神経ブロック</a><a href="../lessons/23-dbs.html" class="">第23回 DBS</a></div></details></div></header>
-<main><div class="meta">配信日：2026-11-23　分野：脳神経外科</div><article><h1>第9回 浅側頭動脈-中大脳動脈バイパス術（STA-MCAバイパス）</h1>
+<main><div class="print-only">医療知識 学習ロードマップ｜第9回 浅側頭動脈-中大脳動脈バイパス術（STA-MCAバイパス）</div><div class="meta">配信日：2026-11-23　分野：脳神経外科</div><div class="print-bar"><a class="pdf-dl" href="../pdf/09-sta-mca.pdf" download="第9回_浅側頭動脈-中大脳動脈バイパス術（STA-MCAバイパス）.pdf" target="_blank" rel="noopener">PDFをダウンロード</a><button type="button" class="print-btn">印刷する</button></div><article><h1>第9回 浅側頭動脈-中大脳動脈バイパス術（STA-MCAバイパス）</h1>
 <p>読み方：せんそくとうどうみゃく ちゅうだいのうどうみゃく バイパスじゅつ（エスティーエー・エムシーエー バイパス）</p>
 <blockquote>
 <p>配信日：2026-11-23 ／ <a href="https://claude.ai/code/session_01Tv91JDskPJ2yynrHzqDdrF" target="_blank" rel="noopener">このレッスンのチャット</a></p>

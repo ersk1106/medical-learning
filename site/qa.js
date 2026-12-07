@@ -169,3 +169,15 @@
   if (!fab || !box || !("IntersectionObserver" in window)) return;
   new IntersectionObserver((es) => { fab.hidden = es[0].isIntersecting; }).observe(box);
 })();
+
+// 印刷ボタン（ブラウザの印刷画面を開く。開けない環境ではPDFのダウンロードを使う）
+(function () {
+  var b = document.querySelector(".print-btn");
+  if (!b) return;
+  b.addEventListener("click", function () {
+    try { window.print(); } catch (e) {
+      var a = document.querySelector(".pdf-dl");
+      if (a) a.click();
+    }
+  });
+})();

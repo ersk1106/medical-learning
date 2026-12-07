@@ -59,6 +59,26 @@ blockquote{margin:12px 0;padding:8px 14px;background:var(--soft);border-left:4px
 .qa-status{color:var(--sub);font-size:13px}
 .qa-fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:14px}
 footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 16px;border-top:1px solid var(--line)}
+.print-bar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.print-bar a,.print-bar button{font:inherit;font-size:14px;padding:7px 14px;border:1px solid var(--accent);border-radius:999px;background:#fff;color:var(--accent);text-decoration:none;cursor:pointer}
+.print-bar a.pdf-dl{background:var(--accent);color:#fff}
+.print-only{display:none}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+ header,#qa,.qa-fab,.pager,.print-bar,footer{display:none!important}
+ body{font-size:10.5pt;line-height:1.65;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ main{max-width:none;padding:0}
+ .print-only{display:block;color:var(--sub);font-size:8.5pt;border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:6px}
+ h1{font-size:18pt;margin:0 0 4px}
+ h2{font-size:13.5pt;margin:16pt 0 5pt;padding-top:6pt;break-after:avoid;page-break-after:avoid}
+ h3{font-size:11.5pt;margin:10pt 0 3pt;break-after:avoid;page-break-after:avoid}
+ p,li{font-size:10.5pt;orphans:3;widows:3}
+ img{display:block;max-height:125mm;width:auto;max-width:100%;margin:6pt auto;break-inside:avoid;page-break-inside:avoid}
+ article a{color:var(--ink);text-decoration:none}
+ table{display:table;font-size:9pt;break-inside:auto}
+ tr,blockquote,li{break-inside:avoid;page-break-inside:avoid}
+ th{white-space:normal}
+}
 """
 
 
@@ -104,7 +124,7 @@ QA = """<section id="qa"><h2>この教材について質問する</h2>
 </section>"""
 
 
-def page(title, body, nav_html, depth, meta_line="", pager=""):
+def page(title, body, nav_html, depth, meta_line="", pager="", tools=""):
     p = "../" * depth
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
@@ -114,7 +134,7 @@ def page(title, body, nav_html, depth, meta_line="", pager=""):
 <body>
 <header><div class="bar"><a class="brand" href="{p}index.html">医療知識 学習ロードマップ</a>
 <details class="nav"><summary>目次</summary><div class="menu">{nav_html}</div></details></div></header>
-<main>{meta_line}<article>{body}</article>{pager}{QA}</main>
+<main><div class="print-only">医療知識 学習ロードマップ｜{html.escape(title)}</div>{meta_line}{tools}<article>{body}</article>{pager}{QA}</main>
 <a class="qa-fab" href="#qa">質問する</a>
 <script src="{p}qa.js"></script>
 <footer>医療系動画制作者のための学習教材。医学的判断の根拠にはせず、必ず専門家の監修を受けてください。</footer>
@@ -165,8 +185,11 @@ def main():
         pg += f'<a class="next" href="{next_[0]}.html">{html.escape(next_[1].get("short",""))} →</a>' if next_ else "<span></span>"
         pg += "</div>"
         ml = f'<div class="meta">配信日：{meta.get("date","")}　分野：{html.escape(meta.get("group",""))}</div>'
+        fname = re.sub(r'[\\/:*?"<>|\s]+', '_', meta.get("title", slug))
+        tb = (f'<div class="print-bar"><a class="pdf-dl" href="../pdf/{slug}.pdf" download="{html.escape(fname)}.pdf" target="_blank" rel="noopener">PDFをダウンロード</a>'
+              '<button type="button" class="print-btn">印刷する</button></div>')
         open(os.path.join(OUT, "lessons", f"{slug}.html"), "w", encoding="utf-8").write(
-            page(meta.get("title", slug), render(text, 1), nav(1, slug), 1, ml, pg))
+            page(meta.get("title", slug), render(text, 1), nav(1, slug), 1, ml, pg, tb))
     print(f"built {len(top)} pages + {len(lessons)} lessons -> {OUT}")
 
 

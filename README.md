@@ -12,6 +12,7 @@
 | `figures/<回>/` | 図（SVGが原本、PNGはサイト用） |
 | `tools/figs.py` | 第2回以降の図を生成（`rsvg-convert` と Noto Sans CJK が必要） |
 | `tools/build.py` | `content/` から `site/` にスマホ向けの静的サイトを生成 |
+| `tools/pdf.py` | `site/lessons/*.html` から印刷用PDF（A4・ページ番号つき）を `site/pdf/` に生成。各回の「PDFをダウンロード」ボタンの保存先 |
 | `tools/qa.js` | 各ページ下部の「この教材について質問する」機能（アーティファクトの sample 機能で Claude に質問） |
 | `site/` | 生成されたサイト（Claude のアーティファクトとして公開） |
 
@@ -20,7 +21,8 @@
 1. `content/lessons/NN-slug.md` を追加し、図を `figures/NN/` に置く
 2. `content/index.md` の一覧の状況とリンク、学習ログを更新
 3. `python3 tools/build.py`
-4. コミットして push、サイトを再公開
+4. `python3 tools/pdf.py NN-slug`（その回のPDF。引数なしで全回）
+5. コミットして push、サイトを再公開（htmlに加えて `pdf/NN-slug.pdf` も送る）
 
 ## 注意
 
